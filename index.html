@@ -1,0 +1,1499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zaid Alhelo | Senior Flutter Developer & Software Engineer</title>
+  <meta name="description" content="Portfolio of Zaid Alhelo - Software Engineer and Flutter Developer with 3+ years of experience specializing in Clean Architecture, BLoC, MVVM, REST APIs, and Firebase." />
+  <meta name="keywords" content="Zaid Alhelo, Flutter Developer, Software Engineer, BLoC, Clean Architecture, Dart, Mobile Developer, UAE, Dubai, React, Node.js" />
+  <meta name="author" content="Zaid Alhelo" />
+
+  <!-- Open Graph Meta -->
+  <meta property="og:title" content="Zaid Alhelo | Senior Flutter Developer & Software Engineer" />
+  <meta property="og:description" content="3+ Years building scalable, high-performance Android and iOS applications with Flutter, BLoC & Clean Architecture." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+
+  <!-- Ambient Glow Backgrounds -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+  <div class="ambient-glow glow-3"></div>
+  <div class="cursor-spotlight"></div>
+
+  <!-- Interactive Particle Constellation Canvas -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ========================================================================
+       STICKY NAVBAR
+       ======================================================================== -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="logo-brand">
+        <div class="logo-icon">
+          <i class="fa-brands fa-flutter"></i>
+        </div>
+        <div class="logo-text">
+          ZAID<span>.DEV</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#architecture" class="nav-link">Architecture</a></li>
+        <li><a href="#education" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="status-indicator">
+          <span class="status-dot"></span>
+          <span>UAE / Remote</span>
+        </div>
+
+        <button id="audio-toggle" class="audio-toggle-btn" title="Toggle Tactile Sound Effects" aria-label="Toggle Sound">
+          <i class="fas fa-volume-xmark"></i>
+        </button>
+
+        <button class="btn btn-primary btn-sm open-cv-modal">
+          <i class="fas fa-file-arrow-down"></i>
+          <span>Resume</span>
+        </button>
+
+        <button class="mobile-toggle" aria-label="Toggle Navigation Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-menu-drawer">
+    <a href="#hero" class="nav-link">Home</a>
+    <a href="#projects" class="nav-link">Projects</a>
+    <a href="#experience" class="nav-link">Experience</a>
+    <a href="#skills" class="nav-link">Skills</a>
+    <a href="#architecture" class="nav-link">Architecture</a>
+    <a href="#education" class="nav-link">About & Certs</a>
+    <a href="#contact" class="nav-link">Contact</a>
+    <div style="margin-top: 10px; display: flex; gap: 10px;">
+      <a href="https://wa.me/971505407578" target="_blank" class="btn btn-emerald btn-sm" style="flex: 1;">
+        <i class="fa-brands fa-whatsapp"></i> WhatsApp
+      </a>
+      <button class="btn btn-primary btn-sm open-cv-modal" style="flex: 1;">
+        <i class="fas fa-file-lines"></i> View CV
+      </button>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       HERO SECTION WITH 3D INTERACTIVE SMARTPHONE SIMULATOR
+       ======================================================================== -->
+  <section id="hero" class="hero-section">
+    <div class="container hero-grid">
+      
+      <!-- Hero Left Text Column -->
+      <div class="hero-content reveal-left">
+        <div class="hero-badge-container">
+          <div class="hero-badge badge-live-radar">
+            <i class="fas fa-bolt"></i>
+            <span>Available For Hire (UAE & Remote)</span>
+          </div>
+          <div class="hero-badge location">
+            <i class="fas fa-location-dot"></i>
+            <span>+971 50 540 7578</span>
+          </div>
+        </div>
+
+        <h1 class="hero-name">
+          Hi, I'm <span class="gradient-text">Zaid Alhelo</span>
+        </h1>
+
+        <div class="hero-title-box">
+          <span>Building</span>
+          <span class="typed-text" id="typed-output"></span>
+        </div>
+
+        <p class="hero-description">
+          <strong>Software Engineer & Flutter Developer</strong> with <strong>3+ years of production experience</strong> engineering scalable, pixel-perfect, 60fps mobile applications for Android & iOS. Champion of <strong>Clean Architecture</strong>, <strong>BLoC & MVVM</strong>, high-throughput REST APIs, and real-time Firebase cloud ecosystems.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-mobile-screen"></i>
+            <span>Explore Projects</span>
+          </a>
+          <button class="btn btn-secondary open-cv-modal">
+            <i class="fas fa-file-pdf"></i>
+            <span>View CV & Credentials</span>
+          </button>
+          <a href="https://wa.me/971505407578" target="_blank" class="btn btn-emerald">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span>Chat on WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- Quick Stats Strip -->
+        <div class="hero-stats-row">
+          <div class="hero-stat-item">
+            <div class="hero-stat-number">3+<span>yr</span></div>
+            <div class="hero-stat-label">Production Exp</div>
+          </div>
+          <div class="hero-stat-item">
+            <div class="hero-stat-number">100<span>%</span></div>
+            <div class="hero-stat-label">Figma Precision</div>
+          </div>
+          <div class="hero-stat-item">
+            <div class="hero-stat-number">60<span>fps</span></div>
+            <div class="hero-stat-label">Smooth UI</div>
+          </div>
+          <div class="hero-stat-item">
+            <div class="hero-stat-number">4<span>+</span></div>
+            <div class="hero-stat-label">Enterprise Apps</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Right 3D Interactive Phone Simulator -->
+      <div class="phone-simulator-wrapper reveal-right delay-200">
+        
+        <!-- Floating Tech Badges around phone -->
+        <div class="floating-chip chip-flutter">
+          <div class="chip-icon" style="background: rgba(0, 210, 255, 0.2); color: #00D2FF;">
+            <i class="fa-brands fa-flutter"></i>
+          </div>
+          <div>
+            <div class="chip-text">Flutter & Dart</div>
+            <div class="chip-sub">Cross-Platform 60fps</div>
+          </div>
+        </div>
+
+        <div class="floating-chip chip-bloc">
+          <div class="chip-icon" style="background: rgba(168, 85, 247, 0.2); color: #C084FC;">
+            <i class="fas fa-cubes"></i>
+          </div>
+          <div>
+            <div class="chip-text">BLoC Pattern</div>
+            <div class="chip-sub">Predictable State Flow</div>
+          </div>
+        </div>
+
+        <div class="floating-chip chip-clean">
+          <div class="chip-icon" style="background: rgba(16, 185, 129, 0.2); color: #34D399;">
+            <i class="fas fa-layer-group"></i>
+          </div>
+          <div>
+            <div class="chip-text">Clean Architecture</div>
+            <div class="chip-sub">Domain / Data / UI</div>
+          </div>
+        </div>
+
+        <!-- Phone Mockup Device -->
+        <div class="phone-mockup-frame">
+          <div class="phone-notch">
+            <div class="notch-sensor"></div>
+            <div class="notch-camera"></div>
+          </div>
+
+          <div class="phone-status-bar">
+            <span>9:41</span>
+            <div>
+              <i class="fas fa-signal" style="margin-right: 4px;"></i>
+              <i class="fas fa-wifi" style="margin-right: 4px;"></i>
+              <i class="fas fa-battery-full"></i>
+            </div>
+          </div>
+
+          <!-- App Header -->
+          <div style="padding: 6px 16px 0;">
+            <div class="app-header">
+              <div class="app-user-info">
+                <div class="app-avatar" id="phone-app-avatar">HR</div>
+                <div>
+                  <div class="app-greeting" id="phone-app-name">Volt HRMS Enterprise</div>
+                  <div class="app-subtitle" id="phone-app-sub">Attendance & Biometrics Live</div>
+                </div>
+              </div>
+              <i class="fas fa-bell" style="font-size: 0.8rem; color: #94A3B8;"></i>
+            </div>
+          </div>
+
+          <!-- Dynamic Phone Screen Content -->
+          <div class="phone-screen" id="phone-screen-content">
+            <div class="app-widget-card highlight">
+              <div class="widget-title">
+                <span>Today's Shift</span>
+                <span class="widget-tag">LIVE BLoC</span>
+              </div>
+              <div class="widget-stat">08:45 AM</div>
+              <div class="widget-subtext">Verified Biometric Check-in • On Time</div>
+            </div>
+
+            <div class="app-action-grid">
+              <div class="app-action-btn" onclick="phoneAction('Clock Out Recorded', 'HRMS attendance logged successfully')">
+                <i class="fas fa-fingerprint"></i>
+                <span>Biometric</span>
+              </div>
+              <div class="app-action-btn" onclick="phoneAction('Leave Requested', 'Workflow routed to department head')">
+                <i class="fas fa-calendar-check"></i>
+                <span>Leave Req</span>
+              </div>
+              <div class="app-action-btn" onclick="phoneAction('Payroll Sync', 'Decrypted secure paystub generated')">
+                <i class="fas fa-file-invoice-dollar"></i>
+                <span>Payroll</span>
+              </div>
+            </div>
+
+            <div class="app-widget-card">
+              <div class="widget-title">
+                <span>Enterprise BLoC State</span>
+                <span class="widget-tag" style="background: rgba(16, 185, 129, 0.2); color: #34D399;">Connected</span>
+              </div>
+              <div class="widget-subtext" style="font-family: var(--font-mono); font-size: 0.65rem; color: #38BDF8;">
+                AttendanceState.verified(userId: "EMP_9042", offlineSync: true)
+              </div>
+            </div>
+          </div>
+
+          <!-- Phone Bottom Navigation Tabs -->
+          <div class="phone-tab-bar">
+            <div class="phone-tab-item active" data-app="hrms">
+              <i class="fas fa-users-gear"></i>
+              <span>HRMS</span>
+            </div>
+            <div class="phone-tab-item" data-app="almudeer">
+              <i class="fas fa-cloud"></i>
+              <span>Almudeer</span>
+            </div>
+            <div class="phone-tab-item" data-app="noor">
+              <i class="fas fa-sparkles"></i>
+              <span>Noor UI</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       FEATURED PROJECTS & APPS SHOWCASE
+       ======================================================================== -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">
+          <i class="fas fa-layer-group"></i> Featured Portfolio
+        </div>
+        <h2 class="section-title">
+          Engineered for <span class="gradient-text">Impact & Performance</span>
+        </h2>
+        <p class="section-subtitle">
+          Real production systems, enterprise mobile platforms, and full-stack solutions built with Clean Architecture, BLoC, and modern tech stacks.
+        </p>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="projects-filter-bar reveal">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="flutter">Flutter Apps</button>
+        <button class="filter-btn" data-filter="enterprise">Enterprise Systems</button>
+        <button class="filter-btn" data-filter="fullstack">Full-Stack & Backend</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid">
+        
+        <!-- Project 1: Volt HRMS -->
+        <div class="project-card reveal" data-category="flutter enterprise">
+          <div class="project-preview-header hrms">
+            <span class="project-type-tag">Enterprise Mobile</span>
+            <span class="project-badge-status"><i class="fas fa-check-circle"></i> Production Ready</span>
+            
+            <div class="project-mockup-mini">
+              <div class="mini-notch"></div>
+              <div class="mini-app-screen">
+                <div class="mini-row accent"></div>
+                <div class="mini-row half"></div>
+                <div class="mini-row"></div>
+                <div class="mini-row accent"></div>
+                <div class="mini-row"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-body">
+            <h3 class="project-title">Volt HRMS Mobile Application</h3>
+            <div class="project-tagline">Enterprise Employee Attendance & Payroll Management Suite</div>
+            <p class="project-desc">
+              Developed and maintained enterprise-scale HRMS mobile applications built with Flutter. Architected for thousands of daily employee biometric punches, shift schedules, automated leave approvals, and secure payroll generation.
+            </p>
+
+            <ul class="project-bullets">
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Engineered with <strong>Clean Architecture & BLoC</strong> pattern for zero state inconsistencies.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Integrated RESTful APIs with secure tokenized JWT authentication workflows.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Eliminated UI rendering bottlenecks, achieving sustained <strong>60 FPS performance</strong>.</span>
+              </li>
+            </ul>
+
+            <div class="project-tech-stack">
+              <span class="tech-pill highlight">Flutter</span>
+              <span class="tech-pill highlight">Dart</span>
+              <span class="tech-pill">BLoC</span>
+              <span class="tech-pill">Clean Architecture</span>
+              <span class="tech-pill">MVVM</span>
+              <span class="tech-pill">REST APIs</span>
+              <span class="tech-pill">Offline SQLite</span>
+            </div>
+
+            <div class="project-actions">
+              <button class="btn btn-outline btn-sm" onclick="showToast('⚡ Volt HRMS: Enterprise BLoC Architecture inspected!')">
+                <i class="fas fa-circle-info"></i> Details
+              </button>
+              <button class="btn btn-primary btn-sm open-cv-modal">
+                <i class="fas fa-file-lines"></i> View CV Role
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Almudeer Platform -->
+        <div class="project-card reveal delay-100" data-category="flutter enterprise">
+          <div class="project-preview-header almudeer">
+            <span class="project-type-tag">Real-Time Cloud</span>
+            <span class="project-badge-status"><i class="fas fa-bolt"></i> Live Firebase</span>
+
+            <div class="project-mockup-mini">
+              <div class="mini-notch"></div>
+              <div class="mini-app-screen">
+                <div class="mini-row" style="background: #A855F7;"></div>
+                <div class="mini-row"></div>
+                <div class="mini-row accent"></div>
+                <div class="mini-row half"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-body">
+            <h3 class="project-title">Almudeer Operations Platform</h3>
+            <div class="project-tagline">Real-Time Business Management & Cloud Data Engine</div>
+            <p class="project-desc">
+              Integrated real-time Firebase backend synchronization for business operations, cloud storage, authentication, and push messaging. Delivered high-efficiency UI/UX optimized across varied Android and iOS device form-factors.
+            </p>
+
+            <ul class="project-bullets">
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Integrated <strong>Firebase Firestore & Cloud Storage</strong> for zero-latency data sync.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Built robust backend REST API connectors and multi-role authentication pipelines.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Optimized memory footprint and image caching across high-density displays.</span>
+              </li>
+            </ul>
+
+            <div class="project-tech-stack">
+              <span class="tech-pill highlight">Flutter</span>
+              <span class="tech-pill highlight">Firebase</span>
+              <span class="tech-pill">Cloud Firestore</span>
+              <span class="tech-pill">Cloud Storage</span>
+              <span class="tech-pill">REST APIs</span>
+              <span class="tech-pill">Push Notifications</span>
+            </div>
+
+            <div class="project-actions">
+              <button class="btn btn-outline btn-sm" onclick="showToast('🔥 Almudeer: Real-Time Firebase sync verified!')">
+                <i class="fas fa-circle-info"></i> Details
+              </button>
+              <button class="btn btn-primary btn-sm open-cv-modal">
+                <i class="fas fa-file-lines"></i> View CV Role
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Noor Al Mamzar -->
+        <div class="project-card reveal delay-200" data-category="flutter">
+          <div class="project-preview-header noor">
+            <span class="project-type-tag">Pixel-Perfect UI</span>
+            <span class="project-badge-status"><i class="fas fa-wand-magic-sparkles"></i> 60 FPS</span>
+
+            <div class="project-mockup-mini">
+              <div class="mini-notch"></div>
+              <div class="mini-app-screen">
+                <div class="mini-row accent"></div>
+                <div class="mini-row"></div>
+                <div class="mini-row half" style="background: #10B981;"></div>
+                <div class="mini-row"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-body">
+            <h3 class="project-title">Noor Al Mamzar Mobile Suite</h3>
+            <div class="project-tagline">High-Performance Modular Flutter Application</div>
+            <p class="project-desc">
+              Constructed reusable atomic UI component libraries, scalable clean architectural foundations, and seamless REST API integrations. Transformed intricate Figma design systems into pixel-accurate Flutter widgets.
+            </p>
+
+            <ul class="project-bullets">
+              <li>
+                <i class="fas fa-check"></i>
+                <span>100% pixel-perfect translation of <strong>Figma design tokens</strong> to Flutter widgets.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Engineered reusable component architecture ensuring rapid feature delivery.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>End-to-end optimization across low-end and flagship Android/iOS smartphones.</span>
+              </li>
+            </ul>
+
+            <div class="project-tech-stack">
+              <span class="tech-pill highlight">Flutter</span>
+              <span class="tech-pill highlight">Dart</span>
+              <span class="tech-pill">Figma to Code</span>
+              <span class="tech-pill">REST APIs</span>
+              <span class="tech-pill">Responsive UI/UX</span>
+              <span class="tech-pill">State Management</span>
+            </div>
+
+            <div class="project-actions">
+              <button class="btn btn-outline btn-sm" onclick="showToast('✨ Noor Al Mamzar: Pixel-perfect UI inspected!')">
+                <i class="fas fa-circle-info"></i> Details
+              </button>
+              <button class="btn btn-primary btn-sm open-cv-modal">
+                <i class="fas fa-file-lines"></i> View CV Role
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Full Stack Services -->
+        <div class="project-card reveal delay-300" data-category="fullstack">
+          <div class="project-preview-header fullstack">
+            <span class="project-type-tag">Full-Stack Backend</span>
+            <span class="project-badge-status"><i class="fas fa-server"></i> High Scale</span>
+
+            <div class="project-mockup-mini">
+              <div class="mini-notch"></div>
+              <div class="mini-app-screen">
+                <div class="mini-row" style="background: #3B82F6;"></div>
+                <div class="mini-row accent"></div>
+                <div class="mini-row"></div>
+                <div class="mini-row half"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-body">
+            <h3 class="project-title">Full-Stack API & Admin Engine</h3>
+            <div class="project-tagline">Node.js, Express, React, PostgreSQL & MongoDB</div>
+            <p class="project-desc">
+              Full-stack backend pipelines and administration dashboards designed to feed high-concurrency mobile clients with resilient data persistence, SQL/NoSQL schema modeling, and secure JWT authentication.
+            </p>
+
+            <ul class="project-bullets">
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Engineered robust RESTful microservices with <strong>Node.js & Express.js</strong>.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Database modeling & indexing with <strong>PostgreSQL, SQL & MongoDB</strong>.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Built reactive administrative web portals using <strong>React.js & JavaScript</strong>.</span>
+              </li>
+            </ul>
+
+            <div class="project-tech-stack">
+              <span class="tech-pill highlight">Node.js</span>
+              <span class="tech-pill highlight">Express.js</span>
+              <span class="tech-pill">React.js</span>
+              <span class="tech-pill">PostgreSQL</span>
+              <span class="tech-pill">MongoDB</span>
+              <span class="tech-pill">SQL</span>
+              <span class="tech-pill">JavaScript</span>
+            </div>
+
+            <div class="project-actions">
+              <button class="btn btn-outline btn-sm" onclick="showToast('⚡ Full-Stack engine details inspected!')">
+                <i class="fas fa-circle-info"></i> Details
+              </button>
+              <button class="btn btn-primary btn-sm open-cv-modal">
+                <i class="fas fa-file-lines"></i> View CV Role
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       WORK EXPERIENCE TIMELINE
+       ======================================================================== -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">
+          <i class="fas fa-briefcase"></i> Career Journey
+        </div>
+        <h2 class="section-title">
+          Professional <span class="gradient-text">Work Experience</span>
+        </h2>
+        <p class="section-subtitle">
+          Demonstrated track record of delivering enterprise mobile apps, driving Clean Architecture, and publishing production Flutter solutions.
+        </p>
+      </div>
+
+      <div class="experience-timeline">
+        
+        <!-- Role 1: Noor Al Mamzar -->
+        <div class="timeline-item current reveal">
+          <div class="timeline-marker">
+            <i class="fas fa-star"></i>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Flutter Developer</h3>
+                <div class="timeline-company">Noor Al Mamzar</div>
+              </div>
+              <div class="timeline-period">
+                <i class="fas fa-calendar-alt"></i> August 2026 – Present
+              </div>
+            </div>
+
+            <ul class="timeline-responsibilities">
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Build reusable UI components and maintain clean, scalable application architecture for next-gen mobile experiences.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Integrate REST APIs and optimize application performance, responsiveness, and state handling across Android and iOS devices.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Transform complex Figma design systems into responsive, pixel-accurate Flutter applications with fluid animations.</span>
+              </li>
+            </ul>
+
+            <div class="timeline-tags">
+              <span class="tech-pill highlight">Flutter</span>
+              <span class="tech-pill">Dart</span>
+              <span class="tech-pill">Clean Architecture</span>
+              <span class="tech-pill">REST APIs</span>
+              <span class="tech-pill">Figma to Code</span>
+              <span class="tech-pill">Android & iOS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Role 2: Almudeer -->
+        <div class="timeline-item reveal delay-100">
+          <div class="timeline-marker">
+            <i class="fas fa-code-branch"></i>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Flutter Developer</h3>
+                <div class="timeline-company">Almudeer</div>
+              </div>
+              <div class="timeline-period">
+                <i class="fas fa-calendar-alt"></i> December 2024 – July 2026
+              </div>
+            </div>
+
+            <ul class="timeline-responsibilities">
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Integrated Firebase suite for real-time data synchronization, cloud user authentication, and distributed storage.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Spearheaded backend integration, REST APIs, authentication rules, and secure data caching mechanisms.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Delivered responsive UI/UX and optimized client performance across diverse mobile hardware profiles.</span>
+              </li>
+            </ul>
+
+            <div class="timeline-tags">
+              <span class="tech-pill highlight">Flutter</span>
+              <span class="tech-pill">Firebase</span>
+              <span class="tech-pill">Cloud Firestore</span>
+              <span class="tech-pill">REST APIs</span>
+              <span class="tech-pill">Authentication</span>
+              <span class="tech-pill">Performance Tuning</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Role 3: Volt HRMS Company -->
+        <div class="timeline-item reveal delay-200">
+          <div class="timeline-marker">
+            <i class="fas fa-mobile-screen-button"></i>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Flutter Developer</h3>
+                <div class="timeline-company">Volt HRMS Company</div>
+              </div>
+              <div class="timeline-period">
+                <i class="fas fa-calendar-alt"></i> May 2023 – July 2024
+              </div>
+            </div>
+
+            <ul class="timeline-responsibilities">
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Developed and maintained enterprise-grade HRMS mobile applications used for real-time employee management and attendance.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Integrated RESTful APIs and implemented secure token authentication, biometric authorization, and payroll routines.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Applied Clean Architecture, BLoC, and MVVM patterns to guarantee maintainability, testability, and enterprise scalability.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Optimized application performance, eradicated UI rendering bottlenecks, and shipped production-ready features.</span>
+              </li>
+            </ul>
+
+            <div class="timeline-tags">
+              <span class="tech-pill highlight">Flutter</span>
+              <span class="tech-pill">BLoC</span>
+              <span class="tech-pill">Clean Architecture</span>
+              <span class="tech-pill">MVVM</span>
+              <span class="tech-pill">Enterprise HRMS</span>
+              <span class="tech-pill">Biometrics</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Role 4: ProgressSoft Internship -->
+        <div class="timeline-item reveal delay-300">
+          <div class="timeline-marker">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Java Developer Intern</h3>
+                <div class="timeline-company">ProgressSoft</div>
+              </div>
+              <div class="timeline-period">
+                <i class="fas fa-calendar-alt"></i> July 2022 – September 2022
+              </div>
+            </div>
+
+            <ul class="timeline-responsibilities">
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Trained in enterprise Java software development with hands-on focus on JSP and MVC architecture.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Developed dynamic web pages, database connectors, and modular backend routines.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Applied Test-Driven Development (TDD) principles to ensure robust, bug-free, and high-quality code.</span>
+              </li>
+            </ul>
+
+            <div class="timeline-tags">
+              <span class="tech-pill highlight">Java</span>
+              <span class="tech-pill">JSP</span>
+              <span class="tech-pill">TDD</span>
+              <span class="tech-pill">Web Applications</span>
+              <span class="tech-pill">Software Engineering</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       TECHNICAL SKILLS MATRIX & ARCHITECTURE PHILOSOPHY
+       ======================================================================== -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">
+          <i class="fas fa-gears"></i> Core Competencies
+        </div>
+        <h2 class="section-title">
+          Skills & <span class="gradient-text">Engineering Proficiency</span>
+        </h2>
+        <p class="section-subtitle">
+          Comprehensive breakdown of mobile frameworks, architecture patterns, backend services, and development toolchains.
+        </p>
+      </div>
+
+      <div class="skills-container">
+        
+        <!-- Category 1: Mobile & Frontend -->
+        <div class="skill-category-card reveal">
+          <div class="skill-category-header">
+            <div class="skill-cat-icon">
+              <i class="fa-brands fa-flutter"></i>
+            </div>
+            <div>
+              <h3 class="skill-cat-title">Mobile & Frontend</h3>
+              <span style="font-size: 0.75rem; color: var(--text-muted);">Android, iOS & Web</span>
+            </div>
+          </div>
+
+          <div class="skill-items-list">
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-brands fa-flutter" style="color: #00D2FF;"></i> Flutter (Dart)</span>
+                <span class="skill-pct">98%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width: 98%;"></div></div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-brands fa-js" style="color: #F7DF1E;"></i> JavaScript (ES6+)</span>
+                <span class="skill-pct">90%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width: 90%;"></div></div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-brands fa-react" style="color: #61DAFB;"></i> React.js</span>
+                <span class="skill-pct">85%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width: 85%;"></div></div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-brands fa-figma" style="color: #F24E1E;"></i> Figma to Code (Pixel-Perfect)</span>
+                <span class="skill-pct">95%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width: 95%;"></div></div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-brands fa-android" style="color: #3DDC84;"></i> Android Studio & VS Code</span>
+                <span class="skill-pct">92%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width: 92%;"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 2: State & Architecture -->
+        <div class="skill-category-card reveal delay-100">
+          <div class="skill-category-header">
+            <div class="skill-cat-icon" style="background: rgba(168, 85, 247, 0.1); border-color: rgba(168, 85, 247, 0.3); color: #C084FC;">
+              <i class="fas fa-sitemap"></i>
+            </div>
+            <div>
+              <h3 class="skill-cat-title">State & Architecture</h3>
+              <span style="font-size: 0.75rem; color: var(--text-muted);">Scalable Clean Design</span>
+            </div>
+          </div>
+
+          <div class="skill-items-list">
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fas fa-layer-group" style="color: #C084FC;"></i> Clean Architecture</span>
+                <span class="skill-pct">96%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width: 96%;"></div></div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fas fa-cubes" style="color: #00D2FF;"></i> BLoC State Management</span>
+                <span class="skill-pct">95%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width: 95%;"></div></div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fas fa-diagram-project" style="color: #34D399;"></i> MVVM Pattern</span>
+                <span class="skill-pct">90%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width: 90%;"></div></div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fas fa-vial-circle-check" style="color: #F59E0B;"></i> TDD & Unit Testing</span>
+                <span class="skill-pct">88%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width: 88%;"></div></div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fas fa-gauge-high" style="color: #38BDF8;"></i> UI & Render Optimization</span>
+                <span class="skill-pct">94%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width: 94%;"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 3: Backend & Data -->
+        <div class="skill-category-card reveal delay-200">
+          <div class="skill-category-header">
+            <div class="skill-cat-icon" style="background: rgba(16, 185, 129, 0.1); border-color: rgba(16, 185, 129, 0.3); color: #34D399;">
+              <i class="fas fa-database"></i>
+            </div>
+            <div>
+              <h3 class="skill-cat-title">Backend & Cloud</h3>
+              <span style="font-size: 0.75rem; color: var(--text-muted);">APIs, Databases & Deployment</span>
+            </div>
+          </div>
+
+          <div class="skill-items-list">
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-solid fa-fire" style="color: #FFA611;"></i> Firebase (Auth, Cloud, Store)</span>
+                <span class="skill-pct">92%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width: 92%;"></div></div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-brands fa-node-js" style="color: #68A063;"></i> Node.js & Express.js</span>
+                <span class="skill-pct">86%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width: 86%;"></div></div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fas fa-server" style="color: #38BDF8;"></i> REST APIs & WebSockets</span>
+                <span class="skill-pct">94%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width: 94%;"></div></div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fas fa-database" style="color: #336791;"></i> SQL, PostgreSQL & MongoDB</span>
+                <span class="skill-pct">88%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width: 88%;"></div></div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-brands fa-google-play" style="color: #00D2FF;"></i> Play Store & App Store Deploy</span>
+                <span class="skill-pct">90%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width: 90%;"></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Clean Architecture Blueprint Showcase -->
+      <div id="architecture" class="architecture-showcase reveal">
+        <div class="arch-header">
+          <div class="section-badge"><i class="fas fa-shield-halved"></i> Engineering Blueprint</div>
+          <h3 class="arch-title">How I Architect Enterprise Flutter Apps</h3>
+          <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto; font-size: 0.95rem;">
+            Separating concerns into deterministic layers ensures testability, zero memory leaks, and seamless multi-team collaboration.
+          </p>
+        </div>
+
+        <div class="arch-grid">
+          <div class="arch-step-card">
+            <div class="arch-step-num">1</div>
+            <div class="arch-step-title">Presentation Layer</div>
+            <p class="arch-step-desc">
+              Stateless & Stateful Widgets listening to BLoC state streams. Zero business logic inside UI build methods.
+            </p>
+          </div>
+
+          <div class="arch-step-card">
+            <div class="arch-step-num">2</div>
+            <div class="arch-step-title">BLoC State Machine</div>
+            <p class="arch-step-desc">
+              Receives UI Events -> Executes UseCases -> Emits immutable States (Loading, Success, Failure).
+            </p>
+          </div>
+
+          <div class="arch-step-card">
+            <div class="arch-step-num">3</div>
+            <div class="arch-step-title">Domain UseCases</div>
+            <p class="arch-step-desc">
+              Pure Dart business rules and entities with zero dependency on Flutter framework, REST libraries, or databases.
+            </p>
+          </div>
+
+          <div class="arch-step-card">
+            <div class="arch-step-num">4</div>
+            <div class="arch-step-title">Data Repositories</div>
+            <p class="arch-step-desc">
+              Abstracted data layer coordinating REST APIs, Firebase, and offline SQLite local cache transparently.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       INTERACTIVE CODE INSPECTOR (TERMINAL VIEW)
+       ======================================================================== -->
+  <section>
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">
+          <i class="fas fa-terminal"></i> Code Quality
+        </div>
+        <h2 class="section-title">
+          Live <span class="gradient-text">Clean Code Inspector</span>
+        </h2>
+        <p class="section-subtitle">
+          Inspect real Flutter & Clean Architecture code snippets written with pure Dart standards and SOLID principles.
+        </p>
+      </div>
+
+      <div class="code-inspector-card reveal">
+        <div class="code-terminal-header">
+          <div class="terminal-dots">
+            <div class="terminal-dot dot-red"></div>
+            <div class="terminal-dot dot-yellow"></div>
+            <div class="terminal-dot dot-green"></div>
+          </div>
+          <div class="terminal-title">zaid_alhelo_architecture.dart — Clean Architecture Showcase</div>
+          <div style="font-size: 0.75rem; color: #00D2FF; font-family: var(--font-mono);">Dart 3.x • Null-Safe</div>
+        </div>
+
+        <div class="code-tabs">
+          <button class="code-tab-btn active" data-snippet="bloc">
+            <i class="fas fa-cubes"></i> attendance_bloc.dart
+          </button>
+          <button class="code-tab-btn" data-snippet="usecase">
+            <i class="fas fa-shield-halved"></i> check_in_usecase.dart
+          </button>
+          <button class="code-tab-btn" data-snippet="di">
+            <i class="fas fa-plug"></i> injection_container.dart
+          </button>
+        </div>
+
+        <pre class="code-content-block" id="code-inspector-content"><span class="token-comment">// Clean Architecture: BLoC State Management Pattern</span>
+<span class="token-kw">class</span> <span class="token-class">AttendanceBloc</span> <span class="token-kw">extends</span> <span class="token-class">Bloc</span>&lt;<span class="token-class">AttendanceEvent</span>, <span class="token-class">AttendanceState</span>&gt; {
+  <span class="token-kw">final</span> <span class="token-class">CheckInUseCase</span> _checkInUseCase;
+  <span class="token-kw">final</span> <span class="token-class">BiometricService</span> _biometricService;
+
+  <span class="token-class">AttendanceBloc</span>({
+    <span class="token-annot">required</span> <span class="token-class">CheckInUseCase</span> checkInUseCase,
+    <span class="token-annot">required</span> <span class="token-class">BiometricService</span> biometricService,
+  }) : _checkInUseCase = checkInUseCase,
+       _biometricService = biometricService,
+       <span class="token-kw">super</span>(<span class="token-class">AttendanceInitialState</span>()) {
+    
+    <span class="token-func">on</span>&lt;<span class="token-class">TriggerBiometricCheckInEvent</span>&gt;(_onCheckIn);
+  }
+
+  <span class="token-kw">Future</span>&lt;<span class="token-kw">void</span>&gt; <span class="token-func">_onCheckIn</span>(
+    <span class="token-class">TriggerBiometricCheckInEvent</span> event,
+    <span class="token-class">Emitter</span>&lt;<span class="token-class">AttendanceState</span>&gt; emit,
+  ) <span class="token-kw">async</span> {
+    emit(<span class="token-class">AttendanceLoadingState</span>());
+    <span class="token-kw">final</span> isAuth = <span class="token-kw">await</span> _biometricService.<span class="token-func">authenticate</span>();
+    
+    <span class="token-kw">if</span> (!isAuth) {
+      emit(<span class="token-class">AttendanceFailureState</span>(message: <span class="token-str">"Biometric verification failed"</span>));
+      <span class="token-kw">return</span>;
+    }
+
+    <span class="token-kw">final</span> result = <span class="token-kw">await</span> _checkInUseCase(<span class="token-class">CheckInParams</span>(time: <span class="token-class">DateTime</span>.<span class="token-func">now</span>()));
+    result.<span class="token-func">fold</span>(
+      (failure) =&gt; emit(<span class="token-class">AttendanceFailureState</span>(message: failure.message)),
+      (record) =&gt; emit(<span class="token-class">AttendanceSuccessState</span>(record: record)),
+    );
+  }
+}</pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       EDUCATION, CERTIFICATIONS & ACHIEVEMENTS
+       ======================================================================== -->
+  <section id="education">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">
+          <i class="fas fa-award"></i> Academic & Verified Credentials
+        </div>
+        <h2 class="section-title">
+          Education & <span class="gradient-text">Certifications</span>
+        </h2>
+        <p class="section-subtitle">
+          Software Engineering foundation combined with advanced specialized mobile architecture accreditations.
+        </p>
+      </div>
+
+      <div class="edu-cert-grid">
+        
+        <!-- Education Card -->
+        <div class="edu-card reveal">
+          <div class="edu-icon-box">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <div class="edu-content">
+            <h3>B.A. in Software Engineering</h3>
+            <div class="edu-institution">Mutah University</div>
+            <div class="edu-meta">
+              <span><i class="fas fa-calendar-alt"></i> 2019 – 2023</span>
+              <span><i class="fas fa-award"></i> Graduate Degree</span>
+            </div>
+            <p class="edu-desc">
+              Comprehensive academic foundation in computer science, software architecture, object-oriented design, algorithms, database engineering, and software lifecycle methodologies.
+            </p>
+          </div>
+        </div>
+
+        <!-- Certification Card -->
+        <div class="cert-card reveal delay-100">
+          <div class="edu-icon-box cert-icon-box">
+            <i class="fas fa-certificate"></i>
+          </div>
+          <div class="edu-content">
+            <h3>Flutter Advanced Course</h3>
+            <div class="edu-institution" style="color: #C084FC;">BLoC & MVVM Pattern Specialist</div>
+            <div class="edu-meta">
+              <span><i class="fas fa-shield-check"></i> Advanced Master</span>
+              <span><i class="fas fa-mobile"></i> Production Grade</span>
+            </div>
+            <p class="edu-desc">
+              Specialized mastery certification in enterprise state management using the BLoC pattern, MVVM separation, reactive streams, dependency injection, and scalable clean architectural practices.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Languages & Key Achievements Banner -->
+      <div class="glass-card reveal" style="margin-top: 36px; padding: 36px;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px; align-items: center;">
+          
+          <div>
+            <h4 style="font-size: 1.1rem; color: #FFFFFF; font-weight: 700; margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+              <i class="fas fa-language" style="color: var(--accent-cyan);"></i> Language Proficiency
+            </h4>
+            <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+              <div style="background: rgba(0, 210, 255, 0.08); border: 1px solid rgba(0, 210, 255, 0.2); padding: 10px 18px; border-radius: var(--radius-md);">
+                <div style="font-weight: 700; color: #FFFFFF;">English</div>
+                <div style="font-size: 0.8rem; color: var(--text-muted);">Professional Working Proficiency</div>
+              </div>
+              <div style="background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.2); padding: 10px 18px; border-radius: var(--radius-md);">
+                <div style="font-weight: 700; color: #FFFFFF;">Arabic</div>
+                <div style="font-size: 0.8rem; color: #34D399;">Native Speaker</div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h4 style="font-size: 1.1rem; color: #FFFFFF; font-weight: 700; margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+              <i class="fas fa-trophy" style="color: #F59E0B;"></i> Key Milestones
+            </h4>
+            <div style="display: flex; flex-direction: column; gap: 6px; font-size: 0.88rem; color: #CBD5E1;">
+              <div><i class="fas fa-check text-cyan" style="color: var(--accent-cyan); margin-right: 6px;"></i> Built and deployed enterprise HRMS mobile applications.</div>
+              <div><i class="fas fa-check text-cyan" style="color: var(--accent-cyan); margin-right: 6px;"></i> Published production applications directly to the Google Play Store.</div>
+              <div><i class="fas fa-check text-cyan" style="color: var(--accent-cyan); margin-right: 6px;"></i> Prepared architectures for iOS App Store release and compliance.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       CONTACT & HIRE ME SECTION
+       ======================================================================== -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">
+          <i class="fas fa-paper-plane"></i> Let's Collaborate
+        </div>
+        <h2 class="section-title">
+          Ready to Build Something <span class="gradient-text">Exceptional?</span>
+        </h2>
+        <p class="section-subtitle">
+          Based in UAE (+971 50 540 7578) and available for full-time roles, contract engineering, and enterprise Flutter leadership.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        
+        <!-- Contact Quick Actions -->
+        <div class="contact-info-panel reveal-left">
+          
+          <!-- Direct WhatsApp Card -->
+          <a href="https://wa.me/971505407578" target="_blank" class="contact-card-item">
+            <div class="contact-card-icon wa">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <div class="contact-card-text">
+              <div class="contact-card-label">Instant WhatsApp</div>
+              <div class="contact-card-value">+971 50 540 7578</div>
+            </div>
+            <button type="button" class="copy-btn" data-copy="+971505407578" title="Copy Number" onclick="event.preventDefault();">
+              <i class="fas fa-copy"></i>
+            </button>
+          </a>
+
+          <!-- Direct Email Card -->
+          <a href="mailto:Zaid.alhello22@gmail.com" class="contact-card-item">
+            <div class="contact-card-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="contact-card-text">
+              <div class="contact-card-label">Direct Email</div>
+              <div class="contact-card-value">Zaid.alhello22@gmail.com</div>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Zaid.alhello22@gmail.com" title="Copy Email" onclick="event.preventDefault();">
+              <i class="fas fa-copy"></i>
+            </button>
+          </a>
+
+          <!-- Direct Phone Call Card -->
+          <a href="tel:+971505407578" class="contact-card-item">
+            <div class="contact-card-icon" style="background: rgba(168, 85, 247, 0.1); border-color: rgba(168, 85, 247, 0.3); color: #C084FC;">
+              <i class="fas fa-phone-volume"></i>
+            </div>
+            <div class="contact-card-text">
+              <div class="contact-card-label">Direct Call (UAE)</div>
+              <div class="contact-card-value">+971 50 540 7578</div>
+            </div>
+            <i class="fas fa-arrow-up-right-from-square" style="color: var(--text-muted); font-size: 0.9rem;"></i>
+          </a>
+
+          <!-- Social Links Strip -->
+          <div style="display: flex; gap: 16px; margin-top: 10px;">
+            <a href="https://linkedin.com" target="_blank" class="btn btn-secondary" style="flex: 1;">
+              <i class="fa-brands fa-linkedin"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://github.com" target="_blank" class="btn btn-secondary" style="flex: 1;">
+              <i class="fa-brands fa-github"></i>
+              <span>GitHub</span>
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Contact Form Card -->
+        <div class="contact-form-card reveal-right delay-100">
+          <h3 style="font-family: var(--font-heading); font-size: 1.4rem; color: #FFFFFF; margin-bottom: 20px; font-weight: 700;">
+            Send a Direct Message
+          </h3>
+
+          <form id="contact-form">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+              <div class="form-group">
+                <label class="form-label" for="form-name">Your Name *</label>
+                <input type="text" id="form-name" class="form-input" placeholder="e.g. Tariq Al-Mansoor" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="form-email">Your Email *</label>
+                <input type="email" id="form-email" class="form-input" placeholder="e.g. tariq@company.ae" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="form-subject">Subject / Project Scope</label>
+              <input type="text" id="form-subject" class="form-input" placeholder="e.g. Flutter Mobile Engineer Position / Project Inquiry" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="form-message">Message *</label>
+              <textarea id="form-message" class="form-textarea" placeholder="Tell me about your mobile vision, requirements, or opportunity..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              <i class="fas fa-paper-plane"></i>
+              <span>Send Message to Zaid</span>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <div class="footer-brand">
+          <h2>ZAID ALHELO</h2>
+          <p>
+            Software Engineer & Senior Flutter Developer. Engineering resilient, clean-architected, 60fps mobile and full-stack solutions for the UAE and global markets.
+          </p>
+          <div style="display: flex; gap: 12px; margin-top: 18px;">
+            <a href="https://wa.me/971505407578" target="_blank" class="btn-icon btn-secondary" title="WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="mailto:Zaid.alhello22@gmail.com" class="btn-icon btn-secondary" title="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" class="btn-icon btn-secondary" title="LinkedIn">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+            <a href="https://github.com" target="_blank" class="btn-icon btn-secondary" title="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-links-list">
+            <li><a href="#hero">Home Overview</a></li>
+            <li><a href="#projects">Featured Mobile Apps</a></li>
+            <li><a href="#experience">Career Journey</a></li>
+            <li><a href="#skills">Skills & Architecture</a></li>
+            <li><a href="#education">Education & Credentials</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Contact & Location</h4>
+          <ul class="footer-links-list">
+            <li><i class="fas fa-phone text-cyan" style="color: var(--accent-cyan); margin-right: 6px;"></i> +971 50 540 7578</li>
+            <li><i class="fas fa-envelope text-cyan" style="color: var(--accent-cyan); margin-right: 6px;"></i> Zaid.alhello22@gmail.com</li>
+            <li><i class="fas fa-map-pin text-cyan" style="color: var(--accent-cyan); margin-right: 6px;"></i> UAE (Dubai / Remote)</li>
+            <li><a href="#" class="open-cv-modal" style="color: var(--accent-cyan); font-weight: 600;"><i class="fas fa-file-pdf"></i> Download Official CV</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Zaid Alhelo. All rights reserved.</div>
+        <div>Engineered with Flutter Precision & Clean Architecture Principles.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       BACK TO TOP BUTTON
+       ======================================================================== -->
+  <button id="back-to-top" class="back-to-top" title="Scroll to top" aria-label="Back to Top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ========================================================================
+       CV / RESUME MODAL & PRINTABLE VIEW
+       ======================================================================== -->
+  <div id="cv-modal" class="modal-overlay">
+    <div class="modal-container">
+      
+      <div class="modal-header">
+        <h3><i class="fa-brands fa-flutter" style="color: var(--accent-cyan);"></i> Official Curriculum Vitae</h3>
+        <button id="close-cv-modal" class="modal-close-btn" aria-label="Close CV Modal">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="cv-preview-sheet" id="printable-cv">
+          
+          <!-- CV Header -->
+          <div class="cv-header">
+            <h1 class="cv-name">Zaid Alhelo</h1>
+            <div class="cv-role">Software Engineer | Flutter Developer</div>
+            <div class="cv-contacts">
+              <span><i class="fas fa-phone"></i> +971 50 540 7578</span>
+              <span><i class="fas fa-envelope"></i> Zaid.alhello22@gmail.com</span>
+              <span><i class="fa-brands fa-linkedin"></i> LinkedIn</span>
+              <span><i class="fa-brands fa-github"></i> GitHub</span>
+            </div>
+          </div>
+
+          <!-- CV Profile -->
+          <div class="cv-section">
+            <div class="cv-section-title">Profile</div>
+            <p>
+              Flutter Developer with 3+ years of experience building scalable, high-performance applications for Android and iOS. Skilled in Flutter, Dart, BLoC, Clean Architecture, REST APIs, Firebase, and translating Figma designs into responsive, pixel-perfect interfaces. Software Engineering graduate from Mu'tah University.
+            </p>
+          </div>
+
+          <!-- CV Experience -->
+          <div class="cv-section">
+            <div class="cv-section-title">Work Experience</div>
+
+            <div style="margin-bottom: 16px;">
+              <div style="display: flex; justify-content: space-between; font-weight: 700; color: #FFFFFF;">
+                <span>Noor Al Mamzar</span>
+                <span style="color: var(--text-muted);">August 2026 – Present</span>
+              </div>
+              <div style="color: var(--accent-cyan); font-weight: 600; font-size: 0.9rem; margin-bottom: 6px;">Flutter Developer</div>
+              <ul style="padding-left: 20px; font-size: 0.88rem; line-height: 1.5;">
+                <li>Build reusable UI components and maintain clean, scalable application architecture.</li>
+                <li>Integrate REST APIs and optimize application performance across Android and iOS devices.</li>
+                <li>Transform Figma designs into responsive, pixel-accurate Flutter applications.</li>
+              </ul>
+            </div>
+
+            <div style="margin-bottom: 16px;">
+              <div style="display: flex; justify-content: space-between; font-weight: 700; color: #FFFFFF;">
+                <span>Almudeer</span>
+                <span style="color: var(--text-muted);">December 2024 – July 2026</span>
+              </div>
+              <div style="color: var(--accent-cyan); font-weight: 600; font-size: 0.9rem; margin-bottom: 6px;">Flutter Developer</div>
+              <ul style="padding-left: 20px; font-size: 0.88rem; line-height: 1.5;">
+                <li>Integrated Firebase for real-time updates, user authentication, and cloud storage.</li>
+                <li>Worked on backend integration, REST APIs, authentication, and data management.</li>
+                <li>Delivered responsive UI/UX and optimized performance across devices.</li>
+              </ul>
+            </div>
+
+            <div style="margin-bottom: 16px;">
+              <div style="display: flex; justify-content: space-between; font-weight: 700; color: #FFFFFF;">
+                <span>Volt HRMS Company</span>
+                <span style="color: var(--text-muted);">May 2023 – July 2024</span>
+              </div>
+              <div style="color: var(--accent-cyan); font-weight: 600; font-size: 0.9rem; margin-bottom: 6px;">Flutter Developer</div>
+              <ul style="padding-left: 20px; font-size: 0.88rem; line-height: 1.5;">
+                <li>Developed and maintained enterprise HRMS mobile applications using Flutter.</li>
+                <li>Integrated RESTful APIs and implemented secure authentication workflows.</li>
+                <li>Applied Clean Architecture, BLoC, and MVVM patterns to improve maintainability and scalability.</li>
+                <li>Optimized application performance and reduced UI rendering bottlenecks for production-ready features.</li>
+              </ul>
+            </div>
+
+            <div>
+              <div style="display: flex; justify-content: space-between; font-weight: 700; color: #FFFFFF;">
+                <span>Internship in ProgressSoft</span>
+                <span style="color: var(--text-muted);">July 2022 – September 2022</span>
+              </div>
+              <div style="color: var(--accent-cyan); font-weight: 600; font-size: 0.9rem; margin-bottom: 6px;">Java Developer</div>
+              <ul style="padding-left: 20px; font-size: 0.88rem; line-height: 1.5;">
+                <li>Trained in Java development with a focus on JSP.</li>
+                <li>Developed dynamic web pages and applications.</li>
+                <li>Applied TDD principles to ensure high-quality code.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- CV Key Achievements -->
+          <div class="cv-section">
+            <div class="cv-section-title">Key Achievements</div>
+            <ul style="padding-left: 20px; font-size: 0.88rem; line-height: 1.5;">
+              <li>Built and deployed production Flutter applications (HRMS systems) used for employee and attendance management.</li>
+              <li>Implemented scalable architecture using BLoC and MVVM with REST API integration and Firebase services.</li>
+              <li>Delivered responsive, high-performance mobile apps with clean UI/UX across multiple devices.</li>
+              <li>Published apps to Google Play Store and prepared for App Store deployment.</li>
+            </ul>
+          </div>
+
+          <!-- CV Skills Grid -->
+          <div class="cv-section">
+            <div class="cv-section-title">Technical Skills</div>
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; font-size: 0.85rem;">
+              <div>• <strong>Flutter & Dart</strong></div>
+              <div>• <strong>Clean Architecture, BLoC, MVVM</strong></div>
+              <div>• <strong>REST APIs & Firebase</strong></div>
+              <div>• <strong>SQL, PostgreSQL, MongoDB</strong></div>
+              <div>• <strong>JavaScript, React.js, Node.js</strong></div>
+              <div>• <strong>Git, GitHub, Android Studio, VS Code</strong></div>
+            </div>
+          </div>
+
+          <!-- CV Education & Certifications -->
+          <div class="cv-section" style="margin-bottom: 0;">
+            <div class="cv-section-title">Education & Certifications</div>
+            <div style="margin-bottom: 8px;">
+              <strong>B.A. in Software Engineering</strong> — Mutah University (2019 - 2023)
+            </div>
+            <div>
+              <strong>Flutter Advanced Course</strong> — BLoC and MVVM Pattern
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-secondary btn-sm" data-copy="Zaid.alhello22@gmail.com">
+          <i class="fas fa-copy"></i> Copy Email
+        </button>
+        <button id="print-cv-btn" class="btn btn-primary btn-sm">
+          <i class="fas fa-print"></i> Print / Save as PDF
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       TOAST NOTIFICATION CONTAINER
+       ======================================================================== -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Scripts -->
+  <script src="js/audio-fx.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
