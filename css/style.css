@@ -426,12 +426,7 @@ section {
   width: 40px;
   height: 40px;
   border-radius: 12px;
-  background: var(--gradient-flutter);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #FFFFFF;
-  font-size: 1.2rem;
+  display: block;
   box-shadow: 0 0 15px rgba(0, 210, 255, 0.4);
 }
 
@@ -842,6 +837,29 @@ section {
   color: #94A3B8;
 }
 
+/* App Description & Skills inside Phone */
+.app-desc-text {
+  font-size: 0.65rem;
+  color: #94A3B8;
+  line-height: 1.5;
+}
+
+.app-skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.app-skill-tag {
+  font-size: 0.58rem;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(0, 210, 255, 0.12);
+  border: 1px solid rgba(0, 210, 255, 0.3);
+  color: #7DD3FC;
+  font-family: var(--font-mono);
+}
+
 /* Phone App Quick Action Buttons */
 .app-action-grid {
   display: grid;
@@ -881,24 +899,33 @@ section {
 
 /* Phone Tab Bar */
 .phone-tab-bar {
-  height: 52px;
+  height: 56px;
   background: #090E1A;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
   display: flex;
   align-items: center;
   justify-content: space-around;
-  padding: 0 10px;
+  gap: 2px;
+  padding: 0 4px;
 }
 
 .phone-tab-item {
+  flex: 1;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   align-items: center;
+  text-align: center;
   gap: 3px;
   color: #64748B;
-  font-size: 0.6rem;
+  font-size: 0.55rem;
+  line-height: 1.1;
   cursor: pointer;
   transition: var(--transition-fast);
+}
+
+.phone-tab-item span {
+  white-space: nowrap;
 }
 
 .phone-tab-item.active {
@@ -1444,6 +1471,12 @@ section {
   transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
+/* Offset for anchor scrolling under fixed navbar */
+section[id],
+#architecture {
+  scroll-margin-top: calc(var(--header-height) + 24px);
+}
+
 /* Architecture Blueprint Card */
 .architecture-showcase {
   background: linear-gradient(135deg, rgba(16, 24, 40, 0.9) 0%, rgba(13, 19, 34, 0.95) 100%);
@@ -1685,7 +1718,7 @@ section {
 
 .contact-grid {
   display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
+  grid-template-columns: 1fr;
   gap: 48px;
 }
 
@@ -2025,6 +2058,83 @@ section {
   display: flex;
   justify-content: flex-end;
   gap: 12px;
+}
+
+/* Project Logos & Screenshots */
+.project-logo {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  background: #FFFFFF;
+  transition: transform var(--transition-normal);
+}
+
+.project-card:hover .project-logo {
+  transform: translateY(-6px) scale(1.04);
+}
+
+.project-modal-logo {
+  width: 32px;
+  height: 32px;
+  object-fit: cover;
+  border-radius: 8px;
+  background: #FFFFFF;
+}
+
+.project-screens {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.project-screens img {
+  width: 100%;
+  height: 260px;
+  object-fit: contain;
+  background: #060A14;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 6px;
+}
+
+@media (max-width: 600px) {
+  .project-screens {
+    grid-template-columns: 1fr;
+  }
+  .project-screens img {
+    height: 320px;
+  }
+}
+
+/* Project Details Modal */
+.project-modal-container {
+  max-width: 700px;
+}
+
+.project-modal-tagline {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--accent-cyan);
+  margin-bottom: 18px;
+}
+
+.project-modal-body .project-bullets {
+  margin-bottom: 0;
+  gap: 10px;
+}
+
+.project-modal-body .project-bullets li {
+  font-size: 0.9rem;
+}
+
+.project-modal-body .project-tech-stack {
+  margin-top: 0;
+  margin-bottom: 0;
+  border-top: none;
+  padding-top: 0;
 }
 
 /* --------------------------------------------------------------------------

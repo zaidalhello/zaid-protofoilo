@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zaid Alhelo | Senior Flutter Developer & Software Engineer</title>
+  <title>Zaid Alhelo </title>
   <meta name="description" content="Portfolio of Zaid Alhelo - Software Engineer and Flutter Developer with 3+ years of experience specializing in Clean Architecture, BLoC, MVVM, REST APIs, and Firebase." />
   <meta name="keywords" content="Zaid Alhelo, Flutter Developer, Software Engineer, BLoC, Clean Architecture, Dart, Mobile Developer, UAE, Dubai, React, Node.js" />
   <meta name="author" content="Zaid Alhelo" />
@@ -45,11 +45,9 @@
   <nav class="navbar">
     <div class="container nav-container">
       <a href="#hero" class="logo-brand">
-        <div class="logo-icon">
-          <i class="fa-brands fa-flutter"></i>
-        </div>
+        <img src="favicon.svg" alt="Zaid Alhelo logo" class="logo-icon" width="40" height="40" />
         <div class="logo-text">
-          ZAID<span>.DEV</span>
+          ZAID <span>ALHELO</span>
         </div>
       </a>
 
@@ -59,14 +57,14 @@
         <li><a href="#experience" class="nav-link">Experience</a></li>
         <li><a href="#skills" class="nav-link">Skills</a></li>
         <li><a href="#architecture" class="nav-link">Architecture</a></li>
-        <li><a href="#education" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Certifications</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
 
       <div class="nav-actions">
         <div class="status-indicator">
           <span class="status-dot"></span>
-          <span>UAE / Remote</span>
+          <span>UAE (Dubai)</span>
         </div>
 
         <button id="audio-toggle" class="audio-toggle-btn" title="Toggle Tactile Sound Effects" aria-label="Toggle Sound">
@@ -238,37 +236,26 @@
 
           <!-- Dynamic Phone Screen Content -->
           <div class="phone-screen" id="phone-screen-content">
-            <div class="app-widget-card highlight">
-              <div class="widget-title">
-                <span>Today's Shift</span>
-                <span class="widget-tag">LIVE BLoC</span>
-              </div>
-              <div class="widget-stat">08:45 AM</div>
-              <div class="widget-subtext">Verified Biometric Check-in • On Time</div>
-            </div>
-
-            <div class="app-action-grid">
-              <div class="app-action-btn" onclick="phoneAction('Clock Out Recorded', 'HRMS attendance logged successfully')">
-                <i class="fas fa-fingerprint"></i>
-                <span>Biometric</span>
-              </div>
-              <div class="app-action-btn" onclick="phoneAction('Leave Requested', 'Workflow routed to department head')">
-                <i class="fas fa-calendar-check"></i>
-                <span>Leave Req</span>
-              </div>
-              <div class="app-action-btn" onclick="phoneAction('Payroll Sync', 'Decrypted secure paystub generated')">
-                <i class="fas fa-file-invoice-dollar"></i>
-                <span>Payroll</span>
-              </div>
-            </div>
-
             <div class="app-widget-card">
               <div class="widget-title">
-                <span>Enterprise BLoC State</span>
-                <span class="widget-tag" style="background: rgba(16, 185, 129, 0.2); color: #34D399;">Connected</span>
+                <span>Description</span>
               </div>
-              <div class="widget-subtext" style="font-family: var(--font-mono); font-size: 0.65rem; color: #38BDF8;">
-                AttendanceState.verified(userId: "EMP_9042", offlineSync: true)
+              <div class="app-desc-text">Cross-platform HRMS mobile app with attendance, leave management, and request workflows. Backend built with ASP.NET Core and C#.</div>
+            </div>
+            <div class="app-widget-card">
+              <div class="widget-title">
+                <span>Skills</span>
+              </div>
+              <div class="app-skill-tags">
+                <span class="app-skill-tag">Flutter</span>
+                <span class="app-skill-tag">Dart</span>
+                <span class="app-skill-tag">C#</span>
+                <span class="app-skill-tag">ASP.NET Core</span>
+                <span class="app-skill-tag">REST APIs</span>
+                <span class="app-skill-tag">EF Core</span>
+                <span class="app-skill-tag">SQL Server</span>
+                <span class="app-skill-tag">Git</span>
+                <span class="app-skill-tag">API Integration</span>
               </div>
             </div>
           </div>
@@ -277,15 +264,27 @@
           <div class="phone-tab-bar">
             <div class="phone-tab-item active" data-app="hrms">
               <i class="fas fa-users-gear"></i>
-              <span>HRMS</span>
+              <span>Volt HRMS</span>
+            </div>
+            <div class="phone-tab-item" data-app="clock">
+              <i class="fas fa-clock"></i>
+              <span>Clock</span>
             </div>
             <div class="phone-tab-item" data-app="almudeer">
               <i class="fas fa-cloud"></i>
               <span>Almudeer</span>
             </div>
-            <div class="phone-tab-item" data-app="noor">
-              <i class="fas fa-sparkles"></i>
-              <span>Noor UI</span>
+            <div class="phone-tab-item" data-app="noor-hr">
+              <i class="fas fa-heart-pulse"></i>
+              <span>Noor HR</span>
+            </div>
+            <div class="phone-tab-item" data-app="noor-doctors">
+              <i class="fas fa-user-doctor"></i>
+              <span>Noor Docs</span>
+            </div>
+            <div class="phone-tab-item" data-app="aesthetic">
+              <i class="fas fa-users"></i>
+              <span>Aesthetic</span>
             </div>
           </div>
         </div>
@@ -311,54 +310,221 @@
         </p>
       </div>
 
-      <!-- Filter Bar -->
-      <div class="projects-filter-bar reveal">
-        <button class="filter-btn active" data-filter="all">All Projects</button>
-        <button class="filter-btn" data-filter="flutter">Flutter Apps</button>
-        <button class="filter-btn" data-filter="enterprise">Enterprise Systems</button>
-        <button class="filter-btn" data-filter="fullstack">Full-Stack & Backend</button>
-      </div>
-
       <!-- Projects Grid -->
       <div class="projects-grid">
         
         <!-- Project 1: Volt HRMS -->
-        <div class="project-card reveal" data-category="flutter enterprise">
+        <div class="project-card reveal" data-category="flutter enterprise fullstack" data-screens="assest/Voltsc1.png,assest/Voltsc2.png,assest/Voltsc3.png">
           <div class="project-preview-header hrms">
-            <span class="project-type-tag">Enterprise Mobile</span>
-            <span class="project-badge-status"><i class="fas fa-check-circle"></i> Production Ready</span>
-            
-            <div class="project-mockup-mini">
-              <div class="mini-notch"></div>
-              <div class="mini-app-screen">
-                <div class="mini-row accent"></div>
-                <div class="mini-row half"></div>
-                <div class="mini-row"></div>
-                <div class="mini-row accent"></div>
-                <div class="mini-row"></div>
-              </div>
-            </div>
+            <span class="project-type-tag">Flutter &amp; Backend</span>
+            <span class="project-badge-status"><i class="fas fa-check-circle"></i> Production App</span>
+
+            <img class="project-logo" src="assest/VoltHrms.png" alt="VOLT HRMS logo" loading="lazy" />
           </div>
 
           <div class="project-body">
-            <h3 class="project-title">Volt HRMS Mobile Application</h3>
-            <div class="project-tagline">Enterprise Employee Attendance & Payroll Management Suite</div>
-            <p class="project-desc">
-              Developed and maintained enterprise-scale HRMS mobile applications built with Flutter. Architected for thousands of daily employee biometric punches, shift schedules, automated leave approvals, and secure payroll generation.
-            </p>
+            <h3 class="project-title">VOLT HRMS</h3>
+            <div class="project-tagline">Flutter Mobile Application</div>
 
             <ul class="project-bullets">
               <li>
                 <i class="fas fa-check"></i>
-                <span>Engineered with <strong>Clean Architecture & BLoC</strong> pattern for zero state inconsistencies.</span>
+                <span>Developed and maintained a cross-platform HRMS mobile application.</span>
               </li>
               <li>
                 <i class="fas fa-check"></i>
-                <span>Integrated RESTful APIs with secure tokenized JWT authentication workflows.</span>
+                <span>Built backend services using <strong>ASP.NET Core and C#</strong>.</span>
               </li>
               <li>
                 <i class="fas fa-check"></i>
-                <span>Eliminated UI rendering bottlenecks, achieving sustained <strong>60 FPS performance</strong>.</span>
+                <span>Developed RESTful APIs for employee management and HR operations.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Implemented employee attendance, leave management, and request workflows.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Integrated mobile application features with backend APIs and database services.</span>
+              </li>
+            </ul>
+
+            <div class="project-tech-stack">
+              <span class="tech-pill highlight">Flutter</span>
+              <span class="tech-pill highlight">Dart</span>
+              <span class="tech-pill">C#</span>
+              <span class="tech-pill">ASP.NET Core</span>
+              <span class="tech-pill">RESTful APIs</span>
+              <span class="tech-pill">Entity Framework Core</span>
+              <span class="tech-pill">SQL Server</span>
+              <span class="tech-pill">Git</span>
+              <span class="tech-pill">API Integration</span>
+            </div>
+
+            <div class="project-actions">
+              <button class="btn btn-outline btn-sm project-details-btn">
+                <i class="fas fa-circle-info"></i> Details
+              </button>
+              <button class="btn btn-primary btn-sm open-cv-modal">
+                <i class="fas fa-file-lines"></i> View CV Role
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Volt Clock -->
+        <div class="project-card reveal delay-100" data-category="flutter enterprise fullstack" data-screens="assest/VOLT%20Clock%20sc1.png,assest/VOLT%20Clock%20sc2.png,assest/VOLT%20Clock%20sc3.png">
+          <div class="project-preview-header fullstack">
+            <span class="project-type-tag">Attendance &amp; Time Tracking</span>
+            <span class="project-badge-status"><i class="fas fa-clock"></i> Mobile + API</span>
+
+            <img class="project-logo" src="assest/VOLT%20Clock.png" alt="VOLT CLOCK logo" loading="lazy" />
+          </div>
+
+          <div class="project-body">
+            <h3 class="project-title">VOLT CLOCK</h3>
+            <div class="project-tagline">Attendance &amp; Time-Tracking Application</div>
+
+            <ul class="project-bullets">
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Developed a mobile attendance and time-tracking application.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Worked on backend development using <strong>ASP.NET Core and C#</strong>.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Developed APIs supporting employee clock-in and clock-out operations.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Integrated attendance data with backend services.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Worked on application maintenance, debugging, and performance improvements.</span>
+              </li>
+            </ul>
+
+            <div class="project-tech-stack">
+              <span class="tech-pill highlight">Flutter</span>
+              <span class="tech-pill highlight">Dart</span>
+              <span class="tech-pill">C#</span>
+              <span class="tech-pill">ASP.NET Core</span>
+              <span class="tech-pill">RESTful APIs</span>
+              <span class="tech-pill">SQL Server</span>
+              <span class="tech-pill">Entity Framework Core</span>
+              <span class="tech-pill">Git</span>
+            </div>
+
+            <div class="project-actions">
+              <button class="btn btn-outline btn-sm project-details-btn">
+                <i class="fas fa-circle-info"></i> Details
+              </button>
+              <button class="btn btn-primary btn-sm open-cv-modal">
+                <i class="fas fa-file-lines"></i> View CV Role
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Almudeer HR -->
+        <div class="project-card reveal delay-200" data-category="flutter enterprise" data-screens="assest/Almudeersc1.png,assest/Almudeersc2.png,assest/Almudeersc3.png">
+          <div class="project-preview-header almudeer">
+            <span class="project-type-tag">Employee Self-Service</span>
+            <span class="project-badge-status"><i class="fas fa-database"></i> Supabase</span>
+
+            <img class="project-logo" src="assest/Almudeer.png" alt="ALMUDEER HR logo" loading="lazy" />
+          </div>
+
+          <div class="project-body">
+            <h3 class="project-title">ALMUDEER HR</h3>
+            <div class="project-tagline">Employee Self-Service Application</div>
+
+            <ul class="project-bullets">
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Developed an employee self-service HR application.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Implemented annual, monthly, and sick leave requests.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Developed employee loan requests, complaints, and reports.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Implemented employee request management and approval workflows.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Integrated <strong>Supabase</strong> for backend services and data management.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Used <strong>Provider</strong> for state management.</span>
+              </li>
+            </ul>
+
+            <div class="project-tech-stack">
+              <span class="tech-pill highlight">Flutter</span>
+              <span class="tech-pill highlight">Dart</span>
+              <span class="tech-pill">Supabase</span>
+              <span class="tech-pill">PostgreSQL</span>
+              <span class="tech-pill">Provider</span>
+              <span class="tech-pill">REST APIs</span>
+              <span class="tech-pill">MVC Architecture</span>
+              <span class="tech-pill">Git</span>
+            </div>
+
+            <div class="project-actions">
+              <button class="btn btn-outline btn-sm project-details-btn">
+                <i class="fas fa-circle-info"></i> Details
+              </button>
+              <button class="btn btn-primary btn-sm open-cv-modal">
+                <i class="fas fa-file-lines"></i> View CV Role
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Noor Al Mamzar HR -->
+        <div class="project-card reveal delay-300" data-category="flutter" data-screens="assest/Noor%20Almamzar%20HR%20sc1.png,assest/Noor%20Almamzar%20HR%20sc2.png,assest/Noor%20Almamzar%20HR%20sc3.png">
+          <div class="project-preview-header noor">
+            <span class="project-type-tag">Patient App</span>
+            <span class="project-badge-status"><i class="fas fa-heart-pulse"></i> Healthcare</span>
+
+            <img class="project-logo" src="assest/Noor%20Almamzar%20HR.png" alt="NOOR AL MAMZAR HR logo" loading="lazy" />
+          </div>
+
+          <div class="project-body">
+            <h3 class="project-title">NOOR AL MAMZAR HR</h3>
+            <div class="project-tagline">Patient Mobile Application</div>
+
+            <ul class="project-bullets">
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Developed a patient-facing mobile application for Noor Al Mamzar Medical Center.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Implemented appointment booking functionality.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Integrated online payment functionality.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Integrated the application with <strong>.NET backend services</strong>.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Worked on application maintenance and troubleshooting.</span>
               </li>
             </ul>
 
@@ -366,14 +532,15 @@
               <span class="tech-pill highlight">Flutter</span>
               <span class="tech-pill highlight">Dart</span>
               <span class="tech-pill">BLoC</span>
-              <span class="tech-pill">Clean Architecture</span>
-              <span class="tech-pill">MVVM</span>
+              <span class="tech-pill">Cubit</span>
+              <span class="tech-pill">.NET</span>
               <span class="tech-pill">REST APIs</span>
-              <span class="tech-pill">Offline SQLite</span>
+              <span class="tech-pill">API Integration</span>
+              <span class="tech-pill">Git</span>
             </div>
 
             <div class="project-actions">
-              <button class="btn btn-outline btn-sm" onclick="showToast('⚡ Volt HRMS: Enterprise BLoC Architecture inspected!')">
+              <button class="btn btn-outline btn-sm project-details-btn">
                 <i class="fas fa-circle-info"></i> Details
               </button>
               <button class="btn btn-primary btn-sm open-cv-modal">
@@ -383,115 +550,55 @@
           </div>
         </div>
 
-        <!-- Project 2: Almudeer Platform -->
-        <div class="project-card reveal delay-100" data-category="flutter enterprise">
-          <div class="project-preview-header almudeer">
-            <span class="project-type-tag">Real-Time Cloud</span>
-            <span class="project-badge-status"><i class="fas fa-bolt"></i> Live Firebase</span>
-
-            <div class="project-mockup-mini">
-              <div class="mini-notch"></div>
-              <div class="mini-app-screen">
-                <div class="mini-row" style="background: #A855F7;"></div>
-                <div class="mini-row"></div>
-                <div class="mini-row accent"></div>
-                <div class="mini-row half"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="project-body">
-            <h3 class="project-title">Almudeer Operations Platform</h3>
-            <div class="project-tagline">Real-Time Business Management & Cloud Data Engine</div>
-            <p class="project-desc">
-              Integrated real-time Firebase backend synchronization for business operations, cloud storage, authentication, and push messaging. Delivered high-efficiency UI/UX optimized across varied Android and iOS device form-factors.
-            </p>
-
-            <ul class="project-bullets">
-              <li>
-                <i class="fas fa-check"></i>
-                <span>Integrated <strong>Firebase Firestore & Cloud Storage</strong> for zero-latency data sync.</span>
-              </li>
-              <li>
-                <i class="fas fa-check"></i>
-                <span>Built robust backend REST API connectors and multi-role authentication pipelines.</span>
-              </li>
-              <li>
-                <i class="fas fa-check"></i>
-                <span>Optimized memory footprint and image caching across high-density displays.</span>
-              </li>
-            </ul>
-
-            <div class="project-tech-stack">
-              <span class="tech-pill highlight">Flutter</span>
-              <span class="tech-pill highlight">Firebase</span>
-              <span class="tech-pill">Cloud Firestore</span>
-              <span class="tech-pill">Cloud Storage</span>
-              <span class="tech-pill">REST APIs</span>
-              <span class="tech-pill">Push Notifications</span>
-            </div>
-
-            <div class="project-actions">
-              <button class="btn btn-outline btn-sm" onclick="showToast('🔥 Almudeer: Real-Time Firebase sync verified!')">
-                <i class="fas fa-circle-info"></i> Details
-              </button>
-              <button class="btn btn-primary btn-sm open-cv-modal">
-                <i class="fas fa-file-lines"></i> View CV Role
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 3: Noor Al Mamzar -->
-        <div class="project-card reveal delay-200" data-category="flutter">
+        <!-- Project 5: Noor Al Mamzar Doctors -->
+        <div class="project-card reveal delay-100" data-category="flutter" data-screens="assest/NOOR%20AL%20MAMZAR%20DOCTORS%20sc2.png,assest/NOOR%20AL%20MAMZAR%20DOCTORS%20sc3.png">
           <div class="project-preview-header noor">
-            <span class="project-type-tag">Pixel-Perfect UI</span>
-            <span class="project-badge-status"><i class="fas fa-wand-magic-sparkles"></i> 60 FPS</span>
+            <span class="project-type-tag">Doctors App</span>
+            <span class="project-badge-status"><i class="fas fa-bell"></i> Push Notifications</span>
 
-            <div class="project-mockup-mini">
-              <div class="mini-notch"></div>
-              <div class="mini-app-screen">
-                <div class="mini-row accent"></div>
-                <div class="mini-row"></div>
-                <div class="mini-row half" style="background: #10B981;"></div>
-                <div class="mini-row"></div>
-              </div>
-            </div>
+            <img class="project-logo" src="assest/NOOR%20AL%20MAMZAR%20DOCTORS%20sc1.png" alt="NOOR AL MAMZAR DOCTORS logo" loading="lazy" />
           </div>
 
           <div class="project-body">
-            <h3 class="project-title">Noor Al Mamzar Mobile Suite</h3>
-            <div class="project-tagline">High-Performance Modular Flutter Application</div>
-            <p class="project-desc">
-              Constructed reusable atomic UI component libraries, scalable clean architectural foundations, and seamless REST API integrations. Transformed intricate Figma design systems into pixel-accurate Flutter widgets.
-            </p>
+            <h3 class="project-title">NOOR AL MAMZAR DOCTORS</h3>
+            <div class="project-tagline">Doctors Mobile Application</div>
 
             <ul class="project-bullets">
               <li>
                 <i class="fas fa-check"></i>
-                <span>100% pixel-perfect translation of <strong>Figma design tokens</strong> to Flutter widgets.</span>
+                <span>Developed a mobile application for doctors at Noor Al Mamzar Medical Center.</span>
               </li>
               <li>
                 <i class="fas fa-check"></i>
-                <span>Engineered reusable component architecture ensuring rapid feature delivery.</span>
+                <span>Integrated <strong>Firebase</strong> for push notifications.</span>
               </li>
               <li>
                 <i class="fas fa-check"></i>
-                <span>End-to-end optimization across low-end and flagship Android/iOS smartphones.</span>
+                <span>Integrated application functionality with <strong>.NET backend services</strong>.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Implemented notification handling and doctor-related workflows.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Worked on application maintenance and troubleshooting.</span>
               </li>
             </ul>
 
             <div class="project-tech-stack">
               <span class="tech-pill highlight">Flutter</span>
               <span class="tech-pill highlight">Dart</span>
-              <span class="tech-pill">Figma to Code</span>
+              <span class="tech-pill">BLoC</span>
+              <span class="tech-pill">Firebase Cloud Messaging (FCM)</span>
+              <span class="tech-pill">.NET</span>
               <span class="tech-pill">REST APIs</span>
-              <span class="tech-pill">Responsive UI/UX</span>
-              <span class="tech-pill">State Management</span>
+              <span class="tech-pill">JSON</span>
+              <span class="tech-pill">Git</span>
             </div>
 
             <div class="project-actions">
-              <button class="btn btn-outline btn-sm" onclick="showToast('✨ Noor Al Mamzar: Pixel-perfect UI inspected!')">
+              <button class="btn btn-outline btn-sm project-details-btn">
                 <i class="fas fa-circle-info"></i> Details
               </button>
               <button class="btn btn-primary btn-sm open-cv-modal">
@@ -501,57 +608,48 @@
           </div>
         </div>
 
-        <!-- Project 4: Full Stack Services -->
-        <div class="project-card reveal delay-300" data-category="fullstack">
-          <div class="project-preview-header fullstack">
-            <span class="project-type-tag">Full-Stack Backend</span>
-            <span class="project-badge-status"><i class="fas fa-server"></i> High Scale</span>
+        <!-- Project 6: American Aesthetic Medical Center HR -->
+        <div class="project-card reveal delay-200" data-category="flutter enterprise" data-screens="assest/AAMC%20HRsc1.png,assest/AAMC%20HRsc2.png,assest/AAMC%20HRsc3.png">
+          <div class="project-preview-header almudeer">
+            <span class="project-type-tag">HR Mobile</span>
+            <span class="project-badge-status"><i class="fas fa-users"></i> Healthcare HR</span>
 
-            <div class="project-mockup-mini">
-              <div class="mini-notch"></div>
-              <div class="mini-app-screen">
-                <div class="mini-row" style="background: #3B82F6;"></div>
-                <div class="mini-row accent"></div>
-                <div class="mini-row"></div>
-                <div class="mini-row half"></div>
-              </div>
-            </div>
+            <img class="project-logo" src="assest/AAMC%20HR.png" alt="AMERICAN AESTHETIC MEDICAL CENTER HR logo" loading="lazy" />
           </div>
 
           <div class="project-body">
-            <h3 class="project-title">Full-Stack API & Admin Engine</h3>
-            <div class="project-tagline">Node.js, Express, React, PostgreSQL & MongoDB</div>
-            <p class="project-desc">
-              Full-stack backend pipelines and administration dashboards designed to feed high-concurrency mobile clients with resilient data persistence, SQL/NoSQL schema modeling, and secure JWT authentication.
-            </p>
+            <h3 class="project-title">AMERICAN AESTHETIC MEDICAL CENTER HR</h3>
+            <div class="project-tagline">HR Mobile Application</div>
 
             <ul class="project-bullets">
               <li>
                 <i class="fas fa-check"></i>
-                <span>Engineered robust RESTful microservices with <strong>Node.js & Express.js</strong>.</span>
+                <span>Contributed to the development of an HR mobile application.</span>
               </li>
               <li>
                 <i class="fas fa-check"></i>
-                <span>Database modeling & indexing with <strong>PostgreSQL, SQL & MongoDB</strong>.</span>
+                <span>Worked on <strong>Flutter</strong> mobile application development and maintenance.</span>
               </li>
               <li>
                 <i class="fas fa-check"></i>
-                <span>Built reactive administrative web portals using <strong>React.js & JavaScript</strong>.</span>
+                <span>Supported application functionality and troubleshooting.</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span>Worked on integrating mobile features with backend services.</span>
               </li>
             </ul>
 
             <div class="project-tech-stack">
-              <span class="tech-pill highlight">Node.js</span>
-              <span class="tech-pill highlight">Express.js</span>
-              <span class="tech-pill">React.js</span>
-              <span class="tech-pill">PostgreSQL</span>
-              <span class="tech-pill">MongoDB</span>
-              <span class="tech-pill">SQL</span>
-              <span class="tech-pill">JavaScript</span>
+              <span class="tech-pill highlight">Flutter</span>
+              <span class="tech-pill highlight">Dart</span>
+              <span class="tech-pill">REST APIs</span>
+              <span class="tech-pill">API Integration</span>
+              <span class="tech-pill">Git</span>
             </div>
 
             <div class="project-actions">
-              <button class="btn btn-outline btn-sm" onclick="showToast('⚡ Full-Stack engine details inspected!')">
+              <button class="btn btn-outline btn-sm project-details-btn">
                 <i class="fas fa-circle-info"></i> Details
               </button>
               <button class="btn btn-primary btn-sm open-cv-modal">
@@ -575,7 +673,7 @@
           <i class="fas fa-briefcase"></i> Career Journey
         </div>
         <h2 class="section-title">
-          Professional <span class="gradient-text">Work Experience</span>
+           <span class="gradient-text">Work Experience</span>
         </h2>
         <p class="section-subtitle">
           Demonstrated track record of delivering enterprise mobile apps, driving Clean Architecture, and publishing production Flutter solutions.
@@ -592,7 +690,7 @@
           <div class="timeline-card">
             <div class="timeline-header">
               <div>
-                <h3 class="timeline-role">Flutter Developer</h3>
+                <h3 class="timeline-role">Flutter &amp; .NET Developer</h3>
                 <div class="timeline-company">Noor Al Mamzar</div>
               </div>
               <div class="timeline-period">
@@ -603,25 +701,42 @@
             <ul class="timeline-responsibilities">
               <li>
                 <i class="fas fa-arrow-right"></i>
-                <span>Build reusable UI components and maintain clean, scalable application architecture for next-gen mobile experiences.</span>
+                <span>Develop, maintain, and enhance cross-platform mobile applications using Flutter and Dart for Android and iOS.</span>
               </li>
               <li>
                 <i class="fas fa-arrow-right"></i>
-                <span>Integrate REST APIs and optimize application performance, responsiveness, and state handling across Android and iOS devices.</span>
+                <span>Develop and integrate backend functionality using C# and ASP.NET Core, building and consuming RESTful APIs.</span>
               </li>
               <li>
                 <i class="fas fa-arrow-right"></i>
-                <span>Transform complex Figma design systems into responsive, pixel-accurate Flutter applications with fluid animations.</span>
+                <span>Contribute to the development and maintenance of Noor Al Mamzar HR, a patient application supporting appointment booking, payments, and patient services.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Develop and maintain Noor Al Mamzar Doctors, integrating Firebase Cloud Messaging, notifications, and backend services.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Maintain and support the American Aesthetic Medical Center HR mobile application.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Handle end-to-end development responsibilities, including feature implementation, API integration, debugging, testing, and performance optimization.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Collaborate with team members to analyze requirements, resolve technical issues, and deliver application improvements.</span>
               </li>
             </ul>
 
             <div class="timeline-tags">
               <span class="tech-pill highlight">Flutter</span>
               <span class="tech-pill">Dart</span>
-              <span class="tech-pill">Clean Architecture</span>
+              <span class="tech-pill">C#</span>
+              <span class="tech-pill">ASP.NET Core</span>
               <span class="tech-pill">REST APIs</span>
-              <span class="tech-pill">Figma to Code</span>
-              <span class="tech-pill">Android & iOS</span>
+              <span class="tech-pill">Firebase Cloud Messaging</span>
+              <span class="tech-pill">Android &amp; iOS</span>
             </div>
           </div>
         </div>
@@ -634,49 +749,115 @@
           <div class="timeline-card">
             <div class="timeline-header">
               <div>
-                <h3 class="timeline-role">Flutter Developer</h3>
+                <h3 class="timeline-role">Flutter &amp; .NET Developer</h3>
                 <div class="timeline-company">Almudeer</div>
               </div>
               <div class="timeline-period">
-                <i class="fas fa-calendar-alt"></i> December 2024 – July 2026
+                <i class="fas fa-calendar-alt"></i> May 2025 – July 2026
               </div>
             </div>
 
             <ul class="timeline-responsibilities">
               <li>
                 <i class="fas fa-arrow-right"></i>
-                <span>Integrated Firebase suite for real-time data synchronization, cloud user authentication, and distributed storage.</span>
+                <span>Developed and maintained the Almudeer HR mobile application using Flutter and Dart.</span>
               </li>
               <li>
                 <i class="fas fa-arrow-right"></i>
-                <span>Spearheaded backend integration, REST APIs, authentication rules, and secure data caching mechanisms.</span>
+                <span>Developed and integrated backend functionality using .NET technologies and RESTful APIs.</span>
               </li>
               <li>
                 <i class="fas fa-arrow-right"></i>
-                <span>Delivered responsive UI/UX and optimized client performance across diverse mobile hardware profiles.</span>
+                <span>Integrated Supabase services and PostgreSQL database functionality to support application features.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Implemented employee management workflows, including annual leave, sick leave, loan requests, complaints, and employee reports.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Used Provider for state management and followed MVC architecture principles.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Managed application features from development through testing, debugging, and maintenance.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Worked on database operations, API integration, and troubleshooting to ensure application reliability.</span>
               </li>
             </ul>
 
             <div class="timeline-tags">
               <span class="tech-pill highlight">Flutter</span>
-              <span class="tech-pill">Firebase</span>
-              <span class="tech-pill">Cloud Firestore</span>
+              <span class="tech-pill">Dart</span>
+              <span class="tech-pill">.NET</span>
               <span class="tech-pill">REST APIs</span>
-              <span class="tech-pill">Authentication</span>
-              <span class="tech-pill">Performance Tuning</span>
+              <span class="tech-pill">Supabase</span>
+              <span class="tech-pill">PostgreSQL</span>
+              <span class="tech-pill">Provider</span>
+              <span class="tech-pill">MVC</span>
             </div>
           </div>
         </div>
 
-        <!-- Role 3: Volt HRMS Company -->
+        <!-- Role 3: FYI Internship -->
         <div class="timeline-item reveal delay-200">
+          <div class="timeline-marker">
+            <i class="fas fa-bug"></i>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Software Developer Intern</h3>
+                <div class="timeline-company">FYI</div>
+              </div>
+              <div class="timeline-period">
+                <i class="fas fa-calendar-alt"></i> August 2024 – April 2025
+              </div>
+            </div>
+
+            <ul class="timeline-responsibilities">
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Contributed to the maintenance and improvement of the FYI AI Workspace application.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Investigated, identified, and resolved software bugs and technical issues.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Improved existing application functionality and helped maintain application stability.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Tested fixes and verified application behavior after implementing changes.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Collaborated with the development team to support ongoing maintenance and software improvements.</span>
+              </li>
+            </ul>
+
+            <div class="timeline-tags">
+              <span class="tech-pill highlight">Software Maintenance</span>
+              <span class="tech-pill">Bug Fixing</span>
+              <span class="tech-pill">Testing</span>
+              <span class="tech-pill">Debugging</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Role 4: Volt HRMS Company -->
+        <div class="timeline-item reveal delay-300">
           <div class="timeline-marker">
             <i class="fas fa-mobile-screen-button"></i>
           </div>
           <div class="timeline-card">
             <div class="timeline-header">
               <div>
-                <h3 class="timeline-role">Flutter Developer</h3>
+                <h3 class="timeline-role">Flutter &amp; .NET Developer</h3>
                 <div class="timeline-company">Volt HRMS Company</div>
               </div>
               <div class="timeline-period">
@@ -687,35 +868,49 @@
             <ul class="timeline-responsibilities">
               <li>
                 <i class="fas fa-arrow-right"></i>
-                <span>Developed and maintained enterprise-grade HRMS mobile applications used for real-time employee management and attendance.</span>
+                <span>Developed and maintained Volt HRMS and Volt Clock mobile applications using Flutter and Dart.</span>
               </li>
               <li>
                 <i class="fas fa-arrow-right"></i>
-                <span>Integrated RESTful APIs and implemented secure token authentication, biometric authorization, and payroll routines.</span>
+                <span>Worked on backend development using C# and .NET technologies to support mobile application functionality.</span>
               </li>
               <li>
                 <i class="fas fa-arrow-right"></i>
-                <span>Applied Clean Architecture, BLoC, and MVVM patterns to guarantee maintainability, testability, and enterprise scalability.</span>
+                <span>Developed and integrated RESTful APIs and connected mobile applications with backend services.</span>
               </li>
               <li>
                 <i class="fas fa-arrow-right"></i>
-                <span>Optimized application performance, eradicated UI rendering bottlenecks, and shipped production-ready features.</span>
+                <span>Implemented HR management features, including employee attendance, time tracking, and workforce management.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Applied BLoC for state management and MVVM principles to maintain clean, scalable application architecture.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Integrated backend data and handled application workflows, debugging, and performance optimization.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Participated in application testing, maintenance, and production releases.</span>
               </li>
             </ul>
 
             <div class="timeline-tags">
               <span class="tech-pill highlight">Flutter</span>
+              <span class="tech-pill">Dart</span>
+              <span class="tech-pill">C#</span>
+              <span class="tech-pill">.NET</span>
+              <span class="tech-pill">REST APIs</span>
               <span class="tech-pill">BLoC</span>
-              <span class="tech-pill">Clean Architecture</span>
               <span class="tech-pill">MVVM</span>
               <span class="tech-pill">Enterprise HRMS</span>
-              <span class="tech-pill">Biometrics</span>
             </div>
           </div>
         </div>
 
-        <!-- Role 4: ProgressSoft Internship -->
-        <div class="timeline-item reveal delay-300">
+        <!-- Role 5: ProgressSoft Internship -->
+        <div class="timeline-item reveal delay-400">
           <div class="timeline-marker">
             <i class="fas fa-graduation-cap"></i>
           </div>
@@ -733,28 +928,35 @@
             <ul class="timeline-responsibilities">
               <li>
                 <i class="fas fa-arrow-right"></i>
-                <span>Trained in enterprise Java software development with hands-on focus on JSP and MVC architecture.</span>
+                <span>Worked with Java, JSP, and MVC architecture in web application development.</span>
               </li>
               <li>
                 <i class="fas fa-arrow-right"></i>
-                <span>Developed dynamic web pages, database connectors, and modular backend routines.</span>
+                <span>Developed dynamic web pages and database connectivity components.</span>
               </li>
               <li>
                 <i class="fas fa-arrow-right"></i>
-                <span>Applied Test-Driven Development (TDD) principles to ensure robust, bug-free, and high-quality code.</span>
+                <span>Implemented backend routines and application functionality.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Practiced Test-Driven Development (TDD) to improve code quality and reliability.</span>
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i>
+                <span>Gained practical experience in debugging, software development practices, and working within a development team.</span>
               </li>
             </ul>
 
             <div class="timeline-tags">
               <span class="tech-pill highlight">Java</span>
               <span class="tech-pill">JSP</span>
+              <span class="tech-pill">MVC</span>
               <span class="tech-pill">TDD</span>
               <span class="tech-pill">Web Applications</span>
-              <span class="tech-pill">Software Engineering</span>
             </div>
           </div>
         </div>
-
       </div>
     </div>
   </section>
@@ -1126,6 +1328,46 @@
           </div>
         </div>
 
+        <!-- Coursera Certification Card: Database Integration and Management -->
+        <div class="cert-card reveal delay-100">
+          <div class="edu-icon-box cert-icon-box">
+            <i class="fas fa-database"></i>
+          </div>
+          <div class="edu-content">
+            <h3>Database Integration and Management</h3>
+            <div class="edu-institution" style="color: #C084FC;">Coursera</div>
+            <div class="edu-meta">
+              <span><i class="fas fa-certificate"></i> Course Certificate</span>
+            </div>
+            <p class="edu-desc">
+              Verified certificate covering database design, integration with applications, and management practices.
+            </p>
+            <a href="https://www.coursera.org/account/accomplishments/verify/JS0RZ3QV24CE" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; font-size: 0.85rem; font-weight: 600; color: var(--accent-cyan);">
+              <i class="fas fa-arrow-up-right-from-square"></i> Verify Certificate
+            </a>
+          </div>
+        </div>
+
+        <!-- Coursera Certification Card: Introduction to Programming With C# -->
+        <div class="cert-card reveal delay-100">
+          <div class="edu-icon-box cert-icon-box">
+            <i class="fas fa-code"></i>
+          </div>
+          <div class="edu-content">
+            <h3>Introduction to Programming With C#</h3>
+            <div class="edu-institution" style="color: #C084FC;">Coursera</div>
+            <div class="edu-meta">
+              <span><i class="fas fa-certificate"></i> Course Certificate</span>
+            </div>
+            <p class="edu-desc">
+              Verified certificate covering programming fundamentals, C# syntax, data types, control flow, and object-oriented programming.
+            </p>
+            <a href="https://www.coursera.org/account/accomplishments/verify/MFNCU3BPT4NO" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; font-size: 0.85rem; font-weight: 600; color: var(--accent-cyan);">
+              <i class="fas fa-arrow-up-right-from-square"></i> Verify Certificate
+            </a>
+          </div>
+        </div>
+
       </div>
 
       <!-- Languages & Key Achievements Banner -->
@@ -1241,41 +1483,6 @@
 
         </div>
 
-        <!-- Contact Form Card -->
-        <div class="contact-form-card reveal-right delay-100">
-          <h3 style="font-family: var(--font-heading); font-size: 1.4rem; color: #FFFFFF; margin-bottom: 20px; font-weight: 700;">
-            Send a Direct Message
-          </h3>
-
-          <form id="contact-form">
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
-              <div class="form-group">
-                <label class="form-label" for="form-name">Your Name *</label>
-                <input type="text" id="form-name" class="form-input" placeholder="e.g. Tariq Al-Mansoor" required />
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="form-email">Your Email *</label>
-                <input type="email" id="form-email" class="form-input" placeholder="e.g. tariq@company.ae" required />
-              </div>
-            </div>
-
-            <div class="form-group">
-              <label class="form-label" for="form-subject">Subject / Project Scope</label>
-              <input type="text" id="form-subject" class="form-input" placeholder="e.g. Flutter Mobile Engineer Position / Project Inquiry" />
-            </div>
-
-            <div class="form-group">
-              <label class="form-label" for="form-message">Message *</label>
-              <textarea id="form-message" class="form-textarea" placeholder="Tell me about your mobile vision, requirements, or opportunity..." required></textarea>
-            </div>
-
-            <button type="submit" class="btn btn-primary" style="width: 100%;">
-              <i class="fas fa-paper-plane"></i>
-              <span>Send Message to Zaid</span>
-            </button>
-          </form>
-        </div>
-
       </div>
     </div>
   </section>
@@ -1324,7 +1531,7 @@
           <ul class="footer-links-list">
             <li><i class="fas fa-phone text-cyan" style="color: var(--accent-cyan); margin-right: 6px;"></i> +971 50 540 7578</li>
             <li><i class="fas fa-envelope text-cyan" style="color: var(--accent-cyan); margin-right: 6px;"></i> Zaid.alhello22@gmail.com</li>
-            <li><i class="fas fa-map-pin text-cyan" style="color: var(--accent-cyan); margin-right: 6px;"></i> UAE (Dubai / Remote)</li>
+            <li><i class="fas fa-map-pin text-cyan" style="color: var(--accent-cyan); margin-right: 6px;"></i> UAE (Dubai)</li>
             <li><a href="#" class="open-cv-modal" style="color: var(--accent-cyan); font-weight: 600;"><i class="fas fa-file-pdf"></i> Download Official CV</a></li>
           </ul>
         </div>
@@ -1346,6 +1553,35 @@
   </button>
 
   <!-- ========================================================================
+       PROJECT DETAILS MODAL
+       ======================================================================== -->
+  <div id="project-modal" class="modal-overlay">
+    <div class="modal-container project-modal-container">
+      <div class="modal-header">
+        <h3><img id="project-modal-logo" class="project-modal-logo" alt="" style="display: none;" /> <span id="project-modal-title">Project</span></h3>
+        <button id="close-project-modal" class="modal-close-btn" aria-label="Close Project Details">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="modal-body project-modal-body">
+        <div id="project-modal-tagline" class="project-modal-tagline"></div>
+        <div class="cv-section">
+          <div class="cv-section-title">Description</div>
+          <ul id="project-modal-desc" class="project-bullets"></ul>
+        </div>
+        <div class="cv-section">
+          <div class="cv-section-title">Skills</div>
+          <div id="project-modal-skills" class="project-tech-stack"></div>
+        </div>
+        <div class="cv-section" id="project-modal-screens-section" style="margin-bottom: 0;">
+          <div class="cv-section-title">Screenshots</div>
+          <div id="project-modal-screens" class="project-screens"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
        CV / RESUME MODAL & PRINTABLE VIEW
        ======================================================================== -->
   <div id="cv-modal" class="modal-overlay">
@@ -1364,12 +1600,13 @@
           <!-- CV Header -->
           <div class="cv-header">
             <h1 class="cv-name">Zaid Alhelo</h1>
-            <div class="cv-role">Software Engineer | Flutter Developer</div>
+            <div class="cv-role">Software Engineer | Flutter &amp; .NET Developer</div>
             <div class="cv-contacts">
               <span><i class="fas fa-phone"></i> +971 50 540 7578</span>
               <span><i class="fas fa-envelope"></i> Zaid.alhello22@gmail.com</span>
-              <span><i class="fa-brands fa-linkedin"></i> LinkedIn</span>
-              <span><i class="fa-brands fa-github"></i> GitHub</span>
+              <span><i class="fas fa-location-dot"></i> UAE (Dubai )</span>
+              <span><i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com/in/zaid-alhelo-b7202921b/" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">linkedin.com/in/zaid-alhelo-b7202921b</a></span>
+              <span><i class="fa-brands fa-github"></i> <a href="https://github.com/zaidalhello" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">github.com/zaidalhello</a></span>
             </div>
           </div>
 
@@ -1377,7 +1614,7 @@
           <div class="cv-section">
             <div class="cv-section-title">Profile</div>
             <p>
-              Flutter Developer with 3+ years of experience building scalable, high-performance applications for Android and iOS. Skilled in Flutter, Dart, BLoC, Clean Architecture, REST APIs, Firebase, and translating Figma designs into responsive, pixel-perfect interfaces. Software Engineering graduate from Mu'tah University.
+              Software Engineer &amp; Flutter Developer with 3+ years of production experience building scalable, high-performance applications for Android and iOS. Skilled in Flutter, Dart, BLoC, Clean Architecture, MVVM, REST APIs, and Firebase, with backend experience in C#, ASP.NET Core, and .NET. Translates Figma designs into responsive, pixel-perfect interfaces. Software Engineering graduate from Mutah University.
             </p>
           </div>
 
@@ -1390,24 +1627,45 @@
                 <span>Noor Al Mamzar</span>
                 <span style="color: var(--text-muted);">August 2026 – Present</span>
               </div>
-              <div style="color: var(--accent-cyan); font-weight: 600; font-size: 0.9rem; margin-bottom: 6px;">Flutter Developer</div>
+              <div style="color: var(--accent-cyan); font-weight: 600; font-size: 0.9rem; margin-bottom: 6px;">Flutter &amp; .NET Developer</div>
               <ul style="padding-left: 20px; font-size: 0.88rem; line-height: 1.5;">
-                <li>Build reusable UI components and maintain clean, scalable application architecture.</li>
-                <li>Integrate REST APIs and optimize application performance across Android and iOS devices.</li>
-                <li>Transform Figma designs into responsive, pixel-accurate Flutter applications.</li>
+                <li>Develop, maintain, and enhance cross-platform mobile applications using Flutter and Dart for Android and iOS.</li>
+                <li>Develop and integrate backend functionality using C# and ASP.NET Core, building and consuming RESTful APIs.</li>
+                <li>Contribute to the development and maintenance of Noor Al Mamzar HR, a patient application supporting appointment booking, payments, and patient services.</li>
+                <li>Develop and maintain Noor Al Mamzar Doctors, integrating Firebase Cloud Messaging, notifications, and backend services.</li>
+                <li>Maintain and support the American Aesthetic Medical Center HR mobile application.</li>
+                <li>Handle end-to-end development, including feature implementation, API integration, debugging, testing, and performance optimization.</li>
               </ul>
             </div>
 
             <div style="margin-bottom: 16px;">
               <div style="display: flex; justify-content: space-between; font-weight: 700; color: #FFFFFF;">
                 <span>Almudeer</span>
-                <span style="color: var(--text-muted);">December 2024 – July 2026</span>
+                <span style="color: var(--text-muted);">May 2025 – July 2026</span>
               </div>
-              <div style="color: var(--accent-cyan); font-weight: 600; font-size: 0.9rem; margin-bottom: 6px;">Flutter Developer</div>
+              <div style="color: var(--accent-cyan); font-weight: 600; font-size: 0.9rem; margin-bottom: 6px;">Flutter &amp; .NET Developer</div>
               <ul style="padding-left: 20px; font-size: 0.88rem; line-height: 1.5;">
-                <li>Integrated Firebase for real-time updates, user authentication, and cloud storage.</li>
-                <li>Worked on backend integration, REST APIs, authentication, and data management.</li>
-                <li>Delivered responsive UI/UX and optimized performance across devices.</li>
+                <li>Developed and maintained the Almudeer HR mobile application using Flutter and Dart.</li>
+                <li>Developed and integrated backend functionality using .NET technologies and RESTful APIs.</li>
+                <li>Integrated Supabase services and PostgreSQL database functionality to support application features.</li>
+                <li>Implemented employee management workflows, including annual leave, sick leave, loan requests, complaints, and employee reports.</li>
+                <li>Used Provider for state management and followed MVC architecture principles.</li>
+                <li>Managed application features from development through testing, debugging, and maintenance.</li>
+              </ul>
+            </div>
+
+            <div style="margin-bottom: 16px;">
+              <div style="display: flex; justify-content: space-between; font-weight: 700; color: #FFFFFF;">
+                <span>FYI</span>
+                <span style="color: var(--text-muted);">August 2024 – April 2025</span>
+              </div>
+              <div style="color: var(--accent-cyan); font-weight: 600; font-size: 0.9rem; margin-bottom: 6px;">Software Developer Intern</div>
+              <ul style="padding-left: 20px; font-size: 0.88rem; line-height: 1.5;">
+                <li>Contributed to the maintenance and improvement of the FYI AI Workspace application.</li>
+                <li>Investigated, identified, and resolved software bugs and technical issues.</li>
+                <li>Improved existing application functionality and helped maintain application stability.</li>
+                <li>Tested fixes and verified application behavior after implementing changes.</li>
+                <li>Collaborated with the development team to support ongoing maintenance and software improvements.</li>
               </ul>
             </div>
 
@@ -1416,37 +1674,43 @@
                 <span>Volt HRMS Company</span>
                 <span style="color: var(--text-muted);">May 2023 – July 2024</span>
               </div>
-              <div style="color: var(--accent-cyan); font-weight: 600; font-size: 0.9rem; margin-bottom: 6px;">Flutter Developer</div>
+              <div style="color: var(--accent-cyan); font-weight: 600; font-size: 0.9rem; margin-bottom: 6px;">Flutter &amp; .NET Developer</div>
               <ul style="padding-left: 20px; font-size: 0.88rem; line-height: 1.5;">
-                <li>Developed and maintained enterprise HRMS mobile applications using Flutter.</li>
-                <li>Integrated RESTful APIs and implemented secure authentication workflows.</li>
-                <li>Applied Clean Architecture, BLoC, and MVVM patterns to improve maintainability and scalability.</li>
-                <li>Optimized application performance and reduced UI rendering bottlenecks for production-ready features.</li>
+                <li>Developed and maintained Volt HRMS and Volt Clock mobile applications using Flutter and Dart.</li>
+                <li>Worked on backend development using C# and .NET technologies to support mobile application functionality.</li>
+                <li>Developed and integrated RESTful APIs and connected mobile applications with backend services.</li>
+                <li>Implemented HR management features, including employee attendance, time tracking, and workforce management.</li>
+                <li>Applied BLoC for state management and MVVM principles to maintain clean, scalable application architecture.</li>
+                <li>Participated in application testing, maintenance, and production releases.</li>
               </ul>
             </div>
 
             <div>
               <div style="display: flex; justify-content: space-between; font-weight: 700; color: #FFFFFF;">
-                <span>Internship in ProgressSoft</span>
+                <span>ProgressSoft</span>
                 <span style="color: var(--text-muted);">July 2022 – September 2022</span>
               </div>
-              <div style="color: var(--accent-cyan); font-weight: 600; font-size: 0.9rem; margin-bottom: 6px;">Java Developer</div>
+              <div style="color: var(--accent-cyan); font-weight: 600; font-size: 0.9rem; margin-bottom: 6px;">Java Developer Intern</div>
               <ul style="padding-left: 20px; font-size: 0.88rem; line-height: 1.5;">
-                <li>Trained in Java development with a focus on JSP.</li>
-                <li>Developed dynamic web pages and applications.</li>
-                <li>Applied TDD principles to ensure high-quality code.</li>
+                <li>Worked with Java, JSP, and MVC architecture in web application development.</li>
+                <li>Developed dynamic web pages and database connectivity components.</li>
+                <li>Implemented backend routines and application functionality.</li>
+                <li>Practiced Test-Driven Development (TDD) to improve code quality and reliability.</li>
+                <li>Gained practical experience in debugging, software development practices, and working within a development team.</li>
               </ul>
             </div>
           </div>
 
-          <!-- CV Key Achievements -->
+          <!-- CV Projects -->
           <div class="cv-section">
-            <div class="cv-section-title">Key Achievements</div>
-            <ul style="padding-left: 20px; font-size: 0.88rem; line-height: 1.5;">
-              <li>Built and deployed production Flutter applications (HRMS systems) used for employee and attendance management.</li>
-              <li>Implemented scalable architecture using BLoC and MVVM with REST API integration and Firebase services.</li>
-              <li>Delivered responsive, high-performance mobile apps with clean UI/UX across multiple devices.</li>
-              <li>Published apps to Google Play Store and prepared for App Store deployment.</li>
+            <div class="cv-section-title">Key Projects</div>
+            <ul style="padding-left: 20px; font-size: 0.88rem; line-height: 1.6;">
+              <li><strong>VOLT HRMS</strong> — Cross-platform HRMS mobile app. Built backend services with C# and ASP.NET Core, RESTful APIs, employee attendance, leave management, and request workflows.</li>
+              <li><strong>VOLT CLOCK</strong> — Attendance and time-tracking app. Developed APIs for clock-in and clock-out operations and improved performance.</li>
+              <li><strong>ALMUDEER HR</strong> — Employee self-service HR app. Leave requests, loans, complaints, and reports with Supabase, PostgreSQL, Provider, and MVC architecture.</li>
+              <li><strong>NOOR AL MAMZAR HR</strong> — Patient mobile app. Appointment booking, online payments, and .NET backend integration with BLoC and Cubit.</li>
+              <li><strong>NOOR AL MAMZAR DOCTORS</strong> — Doctors mobile app. Firebase Cloud Messaging push notifications, notification handling, and .NET backend integration.</li>
+              <li><strong>AMERICAN AESTHETIC MEDICAL CENTER HR</strong> — HR mobile app. Flutter development, API integration, maintenance, and troubleshooting.</li>
             </ul>
           </div>
 
@@ -1454,26 +1718,38 @@
           <div class="cv-section">
             <div class="cv-section-title">Technical Skills</div>
             <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; font-size: 0.85rem;">
-              <div>• <strong>Flutter & Dart</strong></div>
-              <div>• <strong>Clean Architecture, BLoC, MVVM</strong></div>
-              <div>• <strong>REST APIs & Firebase</strong></div>
-              <div>• <strong>SQL, PostgreSQL, MongoDB</strong></div>
+              <div>• <strong>Flutter &amp; Dart</strong></div>
+              <div>• <strong>C#, ASP.NET Core, .NET, Entity Framework Core</strong></div>
+              <div>• <strong>Clean Architecture, BLoC, Cubit, Provider, MVVM, MVC</strong></div>
+              <div>• <strong>RESTful APIs &amp; Firebase (Auth, Cloud Messaging)</strong></div>
+              <div>• <strong>Supabase, PostgreSQL, SQL Server</strong></div>
+              <div>• <strong>.NET &amp; API Integration</strong></div>
               <div>• <strong>JavaScript, React.js, Node.js</strong></div>
-              <div>• <strong>Git, GitHub, Android Studio, VS Code</strong></div>
+              <div>• <strong>Git, GitHub, Android Studio, VS Code, Figma</strong></div>
+              <div>• <strong>TDD &amp; Unit Testing</strong></div>
+              <div>• <strong>Google Play &amp; App Store Deployment</strong></div>
             </div>
           </div>
 
           <!-- CV Education & Certifications -->
           <div class="cv-section" style="margin-bottom: 0;">
-            <div class="cv-section-title">Education & Certifications</div>
+            <div class="cv-section-title">Education &amp; Certifications</div>
             <div style="margin-bottom: 8px;">
-              <strong>B.A. in Software Engineering</strong> — Mutah University (2019 - 2023)
+              <strong>B.A. in Software Engineering</strong> — Mutah University (2019 – 2023)
             </div>
             <div>
               <strong>Flutter Advanced Course</strong> — BLoC and MVVM Pattern
             </div>
+            <div>
+              <strong>Database Integration and Management</strong> — Coursera
+            </div>
+            <div style="margin-bottom: 8px;">
+              <strong>Introduction to Programming With C#</strong> — Coursera
+            </div>
+            <div style="margin-top: 12px;">
+              <strong>Languages:</strong> English (Professional Working Proficiency) · Arabic (Native Speaker)
+            </div>
           </div>
-
         </div>
       </div>
 

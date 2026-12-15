@@ -65,7 +65,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // 3. NAVBAR SCROLL EFFECT & SCROLL SPY
   // --------------------------------------------------------------------------
   const navbar = document.querySelector('.navbar');
-  const sections = document.querySelectorAll('section[id]');
+  const sections = document.querySelectorAll('section[id], #architecture');
   const navLinks = document.querySelectorAll('.nav-link');
   const backToTopBtn = document.getElementById('back-to-top');
 
@@ -86,21 +86,19 @@ document.addEventListener('DOMContentLoaded', () => {
       backToTopBtn?.classList.remove('visible');
     }
 
-    // Scroll spy
+    // Scroll spy (uses viewport position so nested targets like #architecture work)
+    let currentId = null;
     sections.forEach((section) => {
-      const sectionHeight = section.offsetHeight;
-      const sectionTop = section.offsetTop - 120;
-      const sectionId = section.getAttribute('id');
-
-      if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
-        navLinks.forEach((link) => {
-          link.classList.remove('active');
-          if (link.getAttribute('href') === `#${sectionId}`) {
-            link.classList.add('active');
-          }
-        });
+      if (section.getBoundingClientRect().top <= 140) {
+        currentId = section.getAttribute('id');
       }
     });
+
+    if (currentId) {
+      navLinks.forEach((link) => {
+        link.classList.toggle('active', link.getAttribute('href') === `#${currentId}`);
+      });
+    }
   });
 
   backToTopBtn?.addEventListener('click', () => {
@@ -153,113 +151,169 @@ document.addEventListener('DOMContentLoaded', () => {
   const phoneScreen = document.getElementById('phone-screen-content');
 
   const appData = {
-    hrms: {
-      name: 'Volt HRMS Enterprise',
-      subtitle: 'Attendance & Biometrics Live',
+    'hrms': {
+      name: 'VOLT HRMS',
+      subtitle: 'Flutter Mobile Application',
       avatar: 'HR',
       content: `
-        <div class="app-widget-card highlight">
+        <div class="app-widget-card">
           <div class="widget-title">
-            <span>Today's Shift</span>
-            <span class="widget-tag">LIVE BLoC</span>
+            <span>Description</span>
           </div>
-          <div class="widget-stat">08:45 AM</div>
-          <div class="widget-subtext">Verified Biometric Check-in • On Time</div>
-        </div>
-        <div class="app-action-grid">
-          <div class="app-action-btn" onclick="phoneAction('Clock Out Recorded', 'HRMS attendance logged successfully')">
-            <i class="fas fa-fingerprint"></i>
-            <span>Biometric</span>
-          </div>
-          <div class="app-action-btn" onclick="phoneAction('Leave Requested', 'Workflow routed to department head')">
-            <i class="fas fa-calendar-check"></i>
-            <span>Leave Req</span>
-          </div>
-          <div class="app-action-btn" onclick="phoneAction('Payroll Sync', 'Decrypted secure paystub generated')">
-            <i class="fas fa-file-invoice-dollar"></i>
-            <span>Payroll</span>
-          </div>
+          <div class="app-desc-text">Cross-platform HRMS mobile app with attendance, leave management, and request workflows. Backend built with ASP.NET Core and C#.</div>
         </div>
         <div class="app-widget-card">
           <div class="widget-title">
-            <span>Enterprise BLoC State</span>
-            <span class="widget-tag" style="background: rgba(16, 185, 129, 0.2); color: #34D399;">Connected</span>
+            <span>Skills</span>
           </div>
-          <div class="widget-subtext" style="font-family: var(--font-mono); font-size: 0.65rem; color: #38BDF8;">
-            AttendanceState.verified(userId: "EMP_9042", offlineSync: true)
+          <div class="app-skill-tags">
+            <span class="app-skill-tag">Flutter</span>
+            <span class="app-skill-tag">Dart</span>
+            <span class="app-skill-tag">C#</span>
+            <span class="app-skill-tag">ASP.NET Core</span>
+            <span class="app-skill-tag">REST APIs</span>
+            <span class="app-skill-tag">EF Core</span>
+            <span class="app-skill-tag">SQL Server</span>
+            <span class="app-skill-tag">Git</span>
+            <span class="app-skill-tag">API Integration</span>
           </div>
         </div>
       `
     },
-    almudeer: {
-      name: 'Almudeer Operations',
-      subtitle: 'Firebase Real-Time Cloud Sync',
+    'clock': {
+      name: 'VOLT CLOCK',
+      subtitle: 'Attendance & Time-Tracking App',
+      avatar: 'VC',
+      content: `
+        <div class="app-widget-card">
+          <div class="widget-title">
+            <span>Description</span>
+          </div>
+          <div class="app-desc-text">Mobile attendance and time-tracking app. APIs for employee clock-in and clock-out, plus maintenance and performance fixes.</div>
+        </div>
+        <div class="app-widget-card">
+          <div class="widget-title">
+            <span>Skills</span>
+          </div>
+          <div class="app-skill-tags">
+            <span class="app-skill-tag">Flutter</span>
+            <span class="app-skill-tag">Dart</span>
+            <span class="app-skill-tag">C#</span>
+            <span class="app-skill-tag">ASP.NET Core</span>
+            <span class="app-skill-tag">REST APIs</span>
+            <span class="app-skill-tag">SQL Server</span>
+            <span class="app-skill-tag">EF Core</span>
+            <span class="app-skill-tag">Git</span>
+          </div>
+        </div>
+      `
+    },
+    'almudeer': {
+      name: 'ALMUDEER HR',
+      subtitle: 'Employee Self-Service App',
       avatar: 'AM',
       content: `
-        <div class="app-widget-card highlight" style="background: linear-gradient(135deg, rgba(168, 85, 247, 0.15), rgba(0, 210, 255, 0.15)); border-color: rgba(168, 85, 247, 0.3);">
+        <div class="app-widget-card">
           <div class="widget-title">
-            <span>Cloud Sync Rate</span>
-            <span class="widget-tag" style="background: rgba(168, 85, 247, 0.2); color: #C084FC;">99.9%</span>
+            <span>Description</span>
           </div>
-          <div class="widget-stat" style="color: #C084FC;">2,450+ Ops</div>
-          <div class="widget-subtext">Realtime Firestore Streams Active</div>
-        </div>
-        <div class="app-action-grid">
-          <div class="app-action-btn" onclick="phoneAction('Cloud Storage Upload', 'Asset uploaded with tokenized URL')">
-            <i class="fas fa-cloud-arrow-up" style="color: #C084FC;"></i>
-            <span>Cloud Upload</span>
-          </div>
-          <div class="app-action-btn" onclick="phoneAction('Push Broadcast', 'FCM push sent to 12 active managers')">
-            <i class="fas fa-bell" style="color: #C084FC;"></i>
-            <span>Broadcast</span>
-          </div>
-          <div class="app-action-btn" onclick="phoneAction('Auth Verified', 'JWT Session refreshed securely')">
-            <i class="fas fa-shield-halved" style="color: #C084FC;"></i>
-            <span>Auth Rule</span>
-          </div>
+          <div class="app-desc-text">Employee self-service HR app for leave, loans, complaints, reports, and approval workflows. Uses Supabase as the backend.</div>
         </div>
         <div class="app-widget-card">
           <div class="widget-title">
-            <span>Backend Integration</span>
-            <span class="widget-tag" style="background: rgba(0, 210, 255, 0.2); color: #38BDF8;">REST + Socket</span>
+            <span>Skills</span>
           </div>
-          <div class="widget-subtext">Zero latency data pipeline with offline SQLite cache fallback.</div>
+          <div class="app-skill-tags">
+            <span class="app-skill-tag">Flutter</span>
+            <span class="app-skill-tag">Dart</span>
+            <span class="app-skill-tag">Supabase</span>
+            <span class="app-skill-tag">PostgreSQL</span>
+            <span class="app-skill-tag">Provider</span>
+            <span class="app-skill-tag">REST APIs</span>
+            <span class="app-skill-tag">MVC Architecture</span>
+            <span class="app-skill-tag">Git</span>
+          </div>
         </div>
       `
     },
-    noor: {
-      name: 'Noor Al Mamzar Suite',
-      subtitle: 'Pixel-Perfect 60fps Flutter UI',
+    'noor-hr': {
+      name: 'NOOR AL MAMZAR HR',
+      subtitle: 'Patient Mobile Application',
       avatar: 'NM',
       content: `
-        <div class="app-widget-card highlight" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.15), rgba(0, 210, 255, 0.15)); border-color: rgba(16, 185, 129, 0.3);">
+        <div class="app-widget-card">
           <div class="widget-title">
-            <span>Rendering Speed</span>
-            <span class="widget-tag" style="background: rgba(16, 185, 129, 0.2); color: #34D399;">60 FPS</span>
+            <span>Description</span>
           </div>
-          <div class="widget-stat" style="color: #34D399;">0 UI Drops</div>
-          <div class="widget-subtext">Figma to Pixel-Perfect Flutter Widgets</div>
-        </div>
-        <div class="app-action-grid">
-          <div class="app-action-btn" onclick="phoneAction('Custom Animation Triggered', 'Smooth 60fps implicit physics curve')">
-            <i class="fas fa-wand-magic-sparkles" style="color: #34D399;"></i>
-            <span>Motion UI</span>
-          </div>
-          <div class="app-action-btn" onclick="phoneAction('REST Endpoint Called', 'Cached response returned in 18ms')">
-            <i class="fas fa-network-wired" style="color: #34D399;"></i>
-            <span>API Layer</span>
-          </div>
-          <div class="app-action-btn" onclick="phoneAction('Responsive Rebuild', 'Adapted for tablet/phone viewport dynamically')">
-            <i class="fas fa-expand" style="color: #34D399;"></i>
-            <span>Adaptive</span>
-          </div>
+          <div class="app-desc-text">Patient mobile app for Noor Al Mamzar Medical Center with appointment booking, online payment, and .NET backend integration.</div>
         </div>
         <div class="app-widget-card">
           <div class="widget-title">
-            <span>Design System</span>
-            <span class="widget-tag" style="background: rgba(0, 210, 255, 0.2); color: #38BDF8;">Reusable</span>
+            <span>Skills</span>
           </div>
-          <div class="widget-subtext">Modular atomic components with zero redundant rendering.</div>
+          <div class="app-skill-tags">
+            <span class="app-skill-tag">Flutter</span>
+            <span class="app-skill-tag">Dart</span>
+            <span class="app-skill-tag">BLoC</span>
+            <span class="app-skill-tag">Cubit</span>
+            <span class="app-skill-tag">.NET</span>
+            <span class="app-skill-tag">REST APIs</span>
+            <span class="app-skill-tag">API Integration</span>
+            <span class="app-skill-tag">Git</span>
+          </div>
+        </div>
+      `
+    },
+    'noor-doctors': {
+      name: 'NOOR AL MAMZAR DOCTORS',
+      subtitle: 'Doctors Mobile Application',
+      avatar: 'ND',
+      content: `
+        <div class="app-widget-card">
+          <div class="widget-title">
+            <span>Description</span>
+          </div>
+          <div class="app-desc-text">Doctors mobile app for Noor Al Mamzar Medical Center with Firebase push notifications, notification handling, and .NET backend integration.</div>
+        </div>
+        <div class="app-widget-card">
+          <div class="widget-title">
+            <span>Skills</span>
+          </div>
+          <div class="app-skill-tags">
+            <span class="app-skill-tag">Flutter</span>
+            <span class="app-skill-tag">Dart</span>
+            <span class="app-skill-tag">BLoC</span>
+            <span class="app-skill-tag">Firebase FCM</span>
+            <span class="app-skill-tag">.NET</span>
+            <span class="app-skill-tag">REST APIs</span>
+            <span class="app-skill-tag">JSON</span>
+            <span class="app-skill-tag">Git</span>
+          </div>
+        </div>
+      `
+    },
+    'aesthetic': {
+      name: 'AMERICAN AESTHETIC MEDICAL CENTER HR',
+      subtitle: 'HR Mobile Application',
+      avatar: 'AA',
+      content: `
+        <div class="app-widget-card">
+          <div class="widget-title">
+            <span>Description</span>
+          </div>
+          <div class="app-desc-text">HR mobile application built with Flutter, with backend integration, maintenance, and troubleshooting.</div>
+        </div>
+        <div class="app-widget-card">
+          <div class="widget-title">
+            <span>Skills</span>
+          </div>
+          <div class="app-skill-tags">
+            <span class="app-skill-tag">Flutter</span>
+            <span class="app-skill-tag">Dart</span>
+            <span class="app-skill-tag">REST APIs</span>
+            <span class="app-skill-tag">API Integration</span>
+            <span class="app-skill-tag">Git</span>
+          </div>
         </div>
       `
     }
@@ -298,39 +352,6 @@ document.addEventListener('DOMContentLoaded', () => {
     window.soundFX?.playChime();
     showToast(`📱 ${title}: ${message}`);
   };
-
-  // --------------------------------------------------------------------------
-  // 7. PROJECTS FILTER
-  // --------------------------------------------------------------------------
-  const filterBtns = document.querySelectorAll('.filter-btn');
-  const projectCards = document.querySelectorAll('.project-card');
-
-  filterBtns.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      window.soundFX?.playClick();
-      filterBtns.forEach((b) => b.classList.remove('active'));
-      btn.classList.add('active');
-
-      const filterValue = btn.getAttribute('data-filter');
-
-      projectCards.forEach((card) => {
-        const category = card.getAttribute('data-category');
-        if (filterValue === 'all' || category === filterValue || category.includes(filterValue)) {
-          card.style.display = 'flex';
-          setTimeout(() => {
-            card.style.opacity = '1';
-            card.style.transform = 'translateY(0)';
-          }, 50);
-        } else {
-          card.style.opacity = '0';
-          card.style.transform = 'translateY(20px)';
-          setTimeout(() => {
-            card.style.display = 'none';
-          }, 300);
-        }
-      });
-    });
-  });
 
   // --------------------------------------------------------------------------
   // 8. CODE INSPECTOR TABS & SYNTAX SNIPPETS
@@ -464,6 +485,88 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // --------------------------------------------------------------------------
+  // 9b. PROJECT DETAILS MODAL
+  // --------------------------------------------------------------------------
+  const projectModal = document.getElementById('project-modal');
+  const closeProjectBtn = document.getElementById('close-project-modal');
+  const projectModalTitle = document.getElementById('project-modal-title');
+  const projectModalTagline = document.getElementById('project-modal-tagline');
+  const projectModalDesc = document.getElementById('project-modal-desc');
+  const projectModalSkills = document.getElementById('project-modal-skills');
+  const projectModalLogo = document.getElementById('project-modal-logo');
+  const projectModalScreens = document.getElementById('project-modal-screens');
+  const projectModalScreensSection = document.getElementById('project-modal-screens-section');
+
+  function closeProjectModal() {
+    projectModal?.classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  document.querySelectorAll('.project-details-btn').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      const card = btn.closest('.project-card');
+      if (!card || !projectModal) return;
+
+      const title = card.querySelector('.project-title')?.textContent.trim() || '';
+      const tagline = card.querySelector('.project-tagline')?.textContent.trim() || '';
+      const bullets = card.querySelector('.project-bullets');
+      const stack = card.querySelector('.project-tech-stack');
+
+      projectModalTitle.textContent = title;
+      projectModalTagline.textContent = tagline;
+      projectModalDesc.innerHTML = bullets ? bullets.innerHTML : '';
+      projectModalSkills.innerHTML = stack ? stack.innerHTML : '';
+
+      const logoImg = card.querySelector('.project-logo');
+      if (projectModalLogo) {
+        if (logoImg) {
+          projectModalLogo.src = logoImg.getAttribute('src');
+          projectModalLogo.alt = title + ' logo';
+          projectModalLogo.style.display = '';
+        } else {
+          projectModalLogo.removeAttribute('src');
+          projectModalLogo.style.display = 'none';
+        }
+      }
+
+      const screens = (card.getAttribute('data-screens') || '')
+        .split(',')
+        .map((s) => s.trim())
+        .filter(Boolean);
+      if (projectModalScreens) {
+        projectModalScreens.innerHTML = screens
+          .map((src) => `<img src="${src}" alt="${title} screenshot" loading="lazy" />`)
+          .join('');
+      }
+      if (projectModalScreensSection) {
+        projectModalScreensSection.style.display = screens.length ? '' : 'none';
+      }
+
+      window.soundFX?.playChime();
+      projectModal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    });
+  });
+
+  closeProjectBtn?.addEventListener('click', () => {
+    window.soundFX?.playClick();
+    closeProjectModal();
+  });
+
+  projectModal?.addEventListener('click', (e) => {
+    if (e.target === projectModal) {
+      closeProjectModal();
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && projectModal?.classList.contains('active')) {
+      closeProjectModal();
+    }
+  });
+
+  // --------------------------------------------------------------------------
   // 10. COPY TO CLIPBOARD SYSTEM
   // --------------------------------------------------------------------------
   const copyButtons = document.querySelectorAll('[data-copy]');
@@ -480,29 +583,6 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
-
-  // --------------------------------------------------------------------------
-  // 11. CONTACT FORM HANDLER
-  // --------------------------------------------------------------------------
-  const contactForm = document.getElementById('contact-form');
-  if (contactForm) {
-    contactForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const submitBtn = contactForm.querySelector('button[type="submit"]');
-      const originalText = submitBtn.innerHTML;
-
-      submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending message...';
-      submitBtn.disabled = true;
-
-      setTimeout(() => {
-        window.soundFX?.playChime();
-        showToast('🚀 Message sent successfully! Zaid will respond promptly.');
-        contactForm.reset();
-        submitBtn.innerHTML = originalText;
-        submitBtn.disabled = false;
-      }, 1200);
-    });
-  }
 
   // --------------------------------------------------------------------------
   // 12. TOAST NOTIFICATION SYSTEM
