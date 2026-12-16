@@ -9,11 +9,11 @@ document.addEventListener('DOMContentLoaded', () => {
   // --------------------------------------------------------------------------
   const typedTarget = document.getElementById('typed-output');
   const phrases = [
-    'Flutter & Dart Specialist',
-    'Clean Architecture & BLoC Expert',
-    'Full-Stack Software Engineer',
-    'Mobile UI/UX & 60fps Engineer',
-    'Enterprise HRMS Solutions Builder'
+    'Flutter Apps for Android & iOS',
+    'ASP.NET Core REST APIs & Services',
+    'End-to-End Mobile + Backend Solutions',
+    'Scalable Apps with C#, EF Core & SQL Server',
+    'Clean Architecture with BLoC & Provider'
   ];
 
   let phraseIndex = 0;
@@ -155,6 +155,7 @@ document.addEventListener('DOMContentLoaded', () => {
       name: 'VOLT HRMS',
       subtitle: 'Flutter Mobile Application',
       avatar: 'HR',
+      logo: 'assest/VoltHrms.png',
       content: `
         <div class="app-widget-card">
           <div class="widget-title">
@@ -184,6 +185,7 @@ document.addEventListener('DOMContentLoaded', () => {
       name: 'VOLT CLOCK',
       subtitle: 'Attendance & Time-Tracking App',
       avatar: 'VC',
+      logo: 'assest/VOLT%20Clock.png',
       content: `
         <div class="app-widget-card">
           <div class="widget-title">
@@ -212,6 +214,7 @@ document.addEventListener('DOMContentLoaded', () => {
       name: 'ALMUDEER HR',
       subtitle: 'Employee Self-Service App',
       avatar: 'AM',
+      logo: 'assest/Almudeer.png',
       content: `
         <div class="app-widget-card">
           <div class="widget-title">
@@ -240,6 +243,7 @@ document.addEventListener('DOMContentLoaded', () => {
       name: 'NOOR AL MAMZAR HR',
       subtitle: 'Patient Mobile Application',
       avatar: 'NM',
+      logo: 'assest/Noor%20Almamzar%20HR.png',
       content: `
         <div class="app-widget-card">
           <div class="widget-title">
@@ -268,6 +272,7 @@ document.addEventListener('DOMContentLoaded', () => {
       name: 'NOOR AL MAMZAR DOCTORS',
       subtitle: 'Doctors Mobile Application',
       avatar: 'ND',
+      logo: 'assest/NOOR%20AL%20MAMZAR%20DOCTORS%20sc1.png',
       content: `
         <div class="app-widget-card">
           <div class="widget-title">
@@ -296,6 +301,7 @@ document.addEventListener('DOMContentLoaded', () => {
       name: 'AMERICAN AESTHETIC MEDICAL CENTER HR',
       subtitle: 'HR Mobile Application',
       avatar: 'AA',
+      logo: 'assest/AAMC%20HR.png',
       content: `
         <div class="app-widget-card">
           <div class="widget-title">
@@ -338,7 +344,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
           if (headerName) headerName.textContent = data.name;
           if (headerSub) headerSub.textContent = data.subtitle;
-          if (headerAvatar) headerAvatar.textContent = data.avatar;
+          if (headerAvatar) {
+            if (data.logo) {
+              headerAvatar.innerHTML = `<img src="${data.logo}" alt="${data.name} logo" />`;
+            } else {
+              headerAvatar.textContent = data.avatar;
+            }
+          }
 
           phoneScreen.innerHTML = data.content;
           phoneScreen.style.opacity = '1';
