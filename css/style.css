@@ -2636,9 +2636,10 @@ section[id],
     line-height: 1.38 !important;
   }
 
-  /* Keep each job block and project line together on one page */
-  #printable-cv .cv-section > div[style*="margin-bottom: 16px"],
-  #printable-cv .cv-section > div[style*="margin-bottom: 8px"],
+  /* Keep each job, entry, and list line together on one page */
+  #printable-cv .cv-job,
+  #printable-cv .cv-entry,
+  #printable-cv .cv-skill-group,
   #printable-cv li {
     break-inside: avoid;
     page-break-inside: avoid;
