@@ -1,0 +1,183 @@
+%PDF-1.4
+%ту╧╙
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 6925 >>
+stream
+BT /F2 21 Tf 50.00 793.89 Td (ZAID ALHELO) Tj ET
+BT /F2 11 Tf 50.00 776.89 Td (Flutter & .NET Software Developer) Tj ET
+BT /F1 8.6 Tf 50.00 762.89 Td (Dubai, UAE  |  +971 50 540 7578  |  Zaid.alhello22@gmail.com) Tj ET
+BT /F1 8.6 Tf 50.00 751.39 Td (linkedin.com/in/zaid-alhelo-b7202921b  |  github.com/zaidalhello  |  zaidalhello.github.io/zaid-protofoilo) Tj ET
+0.6 w 50.00 741.39 m 545.28 741.39 l S
+BT /F2 9.8 Tf 50.00 731.39 Td (PROFESSIONAL SUMMARY) Tj ET
+0.6 w 50.00 727.39 m 545.28 727.39 l S
+BT /F1 9.6 Tf 50.00 715.39 Td (Software Engineer with 3+ years of experience building cross-platform mobile apps with Flutter and Dart for Android) Tj ET
+BT /F1 9.6 Tf 50.00 701.99 Td (and iOS, and backend services with C#, ASP.NET Core, Entity Framework Core, and SQL Server. Delivers) Tj ET
+BT /F1 9.6 Tf 50.00 688.59 Td (complete applications, from mobile interface to RESTful APIs, database design, and third-party integrations. Strong) Tj ET
+BT /F1 9.6 Tf 50.00 675.19 Td (in Clean Architecture, BLoC, Provider, MVVM, and MVC. Published production apps on the Google Play Store and) Tj ET
+BT /F1 9.6 Tf 50.00 661.79 Td (prepared app architectures for iOS App Store release and compliance. B.A. in Software Engineering, Mutah) Tj ET
+BT /F1 9.6 Tf 50.00 648.39 Td (University \(2019 Ц 2023\).) Tj ET
+BT /F2 9.8 Tf 50.00 628.99 Td (TECHNICAL SKILLS) Tj ET
+0.6 w 50.00 624.99 m 545.28 624.99 l S
+BT /F2 9.6 Tf 50.00 612.99 Td (Mobile: ) Tj ET
+BT /F1 9.6 Tf 86.27 612.99 Td (Flutter, Dart, Android, iOS, Google Play Store, App Store) Tj ET
+BT /F2 9.6 Tf 50.00 599.59 Td (Backend: ) Tj ET
+BT /F1 9.6 Tf 95.88 599.59 Td (C#, .NET, ASP.NET Core, Entity Framework Core, RESTful APIs, WebSockets, API Integration) Tj ET
+BT /F2 9.6 Tf 50.00 586.19 Td (Architecture: ) Tj ET
+BT /F1 9.6 Tf 112.41 586.19 Td (Clean Architecture, BLoC, Cubit, Provider, MVVM, MVC) Tj ET
+BT /F2 9.6 Tf 50.00 572.79 Td (Databases: ) Tj ET
+BT /F1 9.6 Tf 103.88 572.79 Td (SQL Server, PostgreSQL, Supabase, MongoDB, SQL) Tj ET
+BT /F2 9.6 Tf 50.00 559.39 Td (Web: ) Tj ET
+BT /F1 9.6 Tf 76.13 559.39 Td (JavaScript \(ES6+\), React.js, Node.js, Express.js) Tj ET
+BT /F2 9.6 Tf 50.00 545.99 Td (Firebase: ) Tj ET
+BT /F1 9.6 Tf 95.35 545.99 Td (Authentication, Cloud Messaging \(FCM\), Cloud Storage) Tj ET
+BT /F2 9.6 Tf 50.00 532.59 Td (Tools: ) Tj ET
+BT /F1 9.6 Tf 81.47 532.59 Td (Git, GitHub, Android Studio, VS Code, Figma, Figma to Code) Tj ET
+BT /F2 9.6 Tf 50.00 519.19 Td (Practices: ) Tj ET
+BT /F1 9.6 Tf 98.56 519.19 Td (Test-Driven Development \(TDD\), Unit Testing, UI & Render Optimization, Debugging, Performance) Tj ET
+BT /F1 9.6 Tf 62.00 505.79 Td (Optimization) Tj ET
+BT /F2 9.8 Tf 50.00 486.39 Td (WORK EXPERIENCE) Tj ET
+0.6 w 50.00 482.39 m 545.28 482.39 l S
+BT /F2 10 Tf 50.00 470.39 Td (Flutter & .NET Developer ╖ Noor Al Mamzar) Tj ET
+BT /F1 8.6 Tf 457.79 470.39 Td (August 2026 Ц Present) Tj ET
+BT /F1 9.6 Tf 52.00 457.89 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 457.89 Td (Build and maintain cross-platform mobile apps for Android and iOS with Flutter and Dart.) Tj ET
+BT /F1 9.6 Tf 52.00 443.49 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 443.49 Td (Build backend features and RESTful APIs with C# and ASP.NET Core.) Tj ET
+BT /F1 9.6 Tf 52.00 429.09 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 429.09 Td (Develop Noor Al Mamzar HR, a patient app for appointment booking, online payments, and patient services.) Tj ET
+BT /F1 9.6 Tf 52.00 414.69 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 414.69 Td (Develop Noor Al Mamzar Doctors, an app with Firebase Cloud Messaging push notifications and backend) Tj ET
+BT /F1 9.6 Tf 62.00 401.29 Td (services.) Tj ET
+BT /F1 9.6 Tf 52.00 386.89 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 386.89 Td (Maintain and support the American Aesthetic Medical Center HR mobile app.) Tj ET
+BT /F1 9.6 Tf 52.00 372.49 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 372.49 Td (Handle the full development cycle: features, API integration, debugging, testing, and performance.) Tj ET
+BT /F1 9.6 Tf 52.00 358.09 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 358.09 Td (Work with the team to analyze requirements, resolve technical issues, and improve the apps.) Tj ET
+BT /F2 10 Tf 50.00 340.69 Td (Flutter & .NET Developer ╖ Almudeer) Tj ET
+BT /F1 8.6 Tf 461.15 340.69 Td (May 2025 Ц July 2026) Tj ET
+BT /F1 9.6 Tf 52.00 328.19 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 328.19 Td (Developed and maintained the Almudeer HR mobile app with Flutter and Dart.) Tj ET
+BT /F1 9.6 Tf 52.00 313.79 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 313.79 Td (Built backend features and RESTful APIs with .NET.) Tj ET
+BT /F1 9.6 Tf 52.00 299.39 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 299.39 Td (Integrated Supabase and PostgreSQL to support app features.) Tj ET
+BT /F1 9.6 Tf 52.00 284.99 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 284.99 Td (Built employee workflows: annual leave, sick leave, loan requests, complaints, and reports.) Tj ET
+BT /F1 9.6 Tf 52.00 270.59 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 270.59 Td (Used Provider for state management and followed MVC architecture.) Tj ET
+BT /F1 9.6 Tf 52.00 256.19 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 256.19 Td (Handled testing, debugging, database operations, and maintenance to keep the app reliable.) Tj ET
+BT /F2 10 Tf 50.00 238.79 Td (Software Developer Intern ╖ FYI) Tj ET
+BT /F1 8.6 Tf 448.71 238.79 Td (August 2024 Ц April 2025) Tj ET
+BT /F1 9.6 Tf 52.00 226.29 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 226.29 Td (Maintained and improved the FYI AI Workspace application.) Tj ET
+BT /F1 9.6 Tf 52.00 211.89 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 211.89 Td (Found and fixed software bugs and technical issues.) Tj ET
+BT /F1 9.6 Tf 52.00 197.49 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 197.49 Td (Improved app functionality and stability, and tested fixes after each change.) Tj ET
+BT /F1 9.6 Tf 52.00 183.09 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 183.09 Td (Worked with the development team on ongoing maintenance and improvements.) Tj ET
+BT /F2 10 Tf 50.00 165.69 Td (Flutter & .NET Developer ╖ Volt HRMS Company) Tj ET
+BT /F1 8.6 Tf 461.15 165.69 Td (May 2023 Ц July 2024) Tj ET
+BT /F1 9.6 Tf 52.00 153.19 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 153.19 Td (Developed and maintained Volt HRMS and Volt Clock mobile apps with Flutter and Dart.) Tj ET
+BT /F1 9.6 Tf 52.00 138.79 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 138.79 Td (Built backend features with C# and .NET, and integrated RESTful APIs with the mobile apps.) Tj ET
+BT /F1 9.6 Tf 52.00 124.39 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 124.39 Td (Built HR features for employee attendance, time tracking, and workforce management.) Tj ET
+BT /F1 9.6 Tf 52.00 109.99 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 109.99 Td (Used BLoC for state management and MVVM principles for clean, scalable architecture.) Tj ET
+BT /F1 9.6 Tf 52.00 95.59 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 95.59 Td (Handled debugging, performance optimization, testing, maintenance, and production releases.) Tj ET
+BT /F1 8 Tf 50.00 22.00 Td (Zaid Alhelo Ч Curriculum Vitae) Tj ET
+BT /F1 8 Tf 504.36 22.00 Td (Page 1 of 2) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 4051 >>
+stream
+BT /F2 10 Tf 50.00 793.89 Td (Java Developer Intern ╖ ProgressSoft) Tj ET
+BT /F1 8.6 Tf 435.33 793.89 Td (July 2022 Ц September 2022) Tj ET
+BT /F1 9.6 Tf 52.00 781.39 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 781.39 Td (Built web pages and database components with Java, JSP, and MVC architecture.) Tj ET
+BT /F1 9.6 Tf 52.00 766.99 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 766.99 Td (Wrote backend routines and application features.) Tj ET
+BT /F1 9.6 Tf 52.00 752.59 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 752.59 Td (Used Test-Driven Development \(TDD\) to improve code quality.) Tj ET
+BT /F1 9.6 Tf 52.00 738.19 Td (Х) Tj ET
+BT /F1 9.6 Tf 62.00 738.19 Td (Debugged code and worked with the development team.) Tj ET
+BT /F2 9.8 Tf 50.00 714.79 Td (KEY PROJECTS) Tj ET
+0.6 w 50.00 710.79 m 545.28 710.79 l S
+BT /F2 9.8 Tf 50.00 698.79 Td (VOLT HRMS Ч HR Management Mobile Application) Tj ET
+BT /F1 9.6 Tf 50.00 686.29 Td (Cross-platform HRMS app with employee management, attendance, leave management, and request workflows.) Tj ET
+BT /F1 8.8 Tf 50.00 672.89 Td (Stack: Flutter, Dart, C#, ASP.NET Core, RESTful APIs, Entity Framework Core, SQL Server, Git) Tj ET
+BT /F2 9.8 Tf 50.00 656.69 Td (VOLT CLOCK Ч Attendance & Time-Tracking Application) Tj ET
+BT /F1 9.6 Tf 50.00 644.19 Td (Mobile attendance and time-tracking app with APIs for employee clock-in and clock-out, maintenance, debugging,) Tj ET
+BT /F1 9.6 Tf 50.00 630.79 Td (and performance improvements.) Tj ET
+BT /F1 8.8 Tf 50.00 617.39 Td (Stack: Flutter, Dart, C#, ASP.NET Core, RESTful APIs, Entity Framework Core, SQL Server, Git) Tj ET
+BT /F2 9.8 Tf 50.00 601.19 Td (ALMUDEER HR Ч Employee Self-Service Application) Tj ET
+BT /F1 9.6 Tf 50.00 588.69 Td (Employee self-service HR app for annual, monthly, and sick leave requests, loans, complaints, reports, and approval) Tj ET
+BT /F1 9.6 Tf 50.00 575.29 Td (workflows.) Tj ET
+BT /F1 8.8 Tf 50.00 561.89 Td (Stack: Flutter, Dart, Supabase, PostgreSQL, Provider, REST APIs, MVC, Git) Tj ET
+BT /F2 9.8 Tf 50.00 545.69 Td (NOOR AL MAMZAR HR Ч Patient Mobile Application) Tj ET
+BT /F1 9.6 Tf 50.00 533.19 Td (Patient app for Noor Al Mamzar Medical Center with appointment booking, online payments, patient services, and) Tj ET
+BT /F1 9.6 Tf 50.00 519.79 Td (.NET backend integration.) Tj ET
+BT /F1 8.8 Tf 50.00 506.39 Td (Stack: Flutter, Dart, BLoC, Cubit, .NET, REST APIs, API Integration, Git) Tj ET
+BT /F2 9.8 Tf 50.00 490.19 Td (NOOR AL MAMZAR DOCTORS Ч Doctors Mobile Application) Tj ET
+BT /F1 9.6 Tf 50.00 477.69 Td (Doctors app for Noor Al Mamzar Medical Center with Firebase push notifications, notification handling, doctor) Tj ET
+BT /F1 9.6 Tf 50.00 464.29 Td (workflows, and .NET backend integration.) Tj ET
+BT /F1 8.8 Tf 50.00 450.89 Td (Stack: Flutter, Dart, BLoC, Firebase Cloud Messaging \(FCM\), .NET, REST APIs, JSON, Git) Tj ET
+BT /F2 9.8 Tf 50.00 434.69 Td (AMERICAN AESTHETIC MEDICAL CENTER HR Ч HR Mobile Application) Tj ET
+BT /F1 9.6 Tf 50.00 422.19 Td (HR mobile app built and maintained with Flutter, with backend integration, troubleshooting, and feature support.) Tj ET
+BT /F1 8.8 Tf 50.00 408.79 Td (Stack: Flutter, Dart, REST APIs, API Integration, Git) Tj ET
+BT /F2 9.8 Tf 50.00 386.59 Td (EDUCATION) Tj ET
+0.6 w 50.00 382.59 m 545.28 382.59 l S
+BT /F2 9.6 Tf 50.00 370.59 Td (B.A. in Software Engineering Ч Mutah University) Tj ET
+BT /F1 8.6 Tf 497.46 370.59 Td (2019 Ц 2023) Tj ET
+BT /F2 9.8 Tf 50.00 349.69 Td (CERTIFICATIONS) Tj ET
+0.6 w 50.00 345.69 m 545.28 345.69 l S
+BT /F2 9.6 Tf 50.00 333.69 Td (Flutter Advanced Course Ч BLoC & MVVM Pattern) Tj ET
+BT /F2 9.6 Tf 50.00 318.79 Td (Database Integration and Management Ч Coursera) Tj ET
+BT /F2 9.6 Tf 50.00 303.89 Td (Introduction to Programming With C# Ч Coursera) Tj ET
+BT /F2 9.8 Tf 50.00 282.99 Td (LANGUAGES) Tj ET
+0.6 w 50.00 278.99 m 545.28 278.99 l S
+BT /F1 9.6 Tf 50.00 266.99 Td (English Ч Professional Working Proficiency  ╖  Arabic Ч Native Speaker) Tj ET
+BT /F1 8 Tf 50.00 22.00 Td (Zaid Alhelo Ч Curriculum Vitae) Tj ET
+BT /F1 8 Tf 504.36 22.00 Td (Page 2 of 2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000007303 00000 n 
+0000007445 00000 n 
+0000011548 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+11690
+%%EOF

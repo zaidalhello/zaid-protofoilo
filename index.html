@@ -27,6 +27,7 @@
   <!-- Stylesheets -->
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/cv.css" />
 </head>
 <body>
 
@@ -1628,164 +1629,219 @@
        CV / RESUME MODAL & PRINTABLE VIEW
        ======================================================================== -->
   <div id="cv-modal" class="modal-overlay">
-    <div class="modal-container">
-      
+    <div class="modal-container cv-modal-container">
       <div class="modal-header">
-        <h3><img src="favicon.svg" alt="Zaid Alhelo logo" width="24" height="24" style="vertical-align: middle; margin-right: 8px;" /> Official Curriculum Vitae</h3>
+        <h3><img src="favicon.svg" alt="Zaid Alhelo logo" width="22" height="22" /> Curriculum Vitae</h3>
         <button id="close-cv-modal" class="modal-close-btn" aria-label="Close CV Modal">
           <i class="fas fa-times"></i>
         </button>
       </div>
 
-      <div class="modal-body">
-        <div class="cv-preview-sheet" id="printable-cv">
+      <div class="modal-body cv-modal-body">
+        <div class="cv-sheet" id="printable-cv">
 
           <!-- CV Header -->
-          <div class="cv-header">
+          <header class="cv-head">
             <h1 class="cv-name">Zaid Alhelo</h1>
-            <div class="cv-role">Software Engineer | Flutter &amp; .NET Developer</div>
-            <div class="cv-contacts">
-              <span>Phone: +971 50 540 7578</span>
-              <span>Email: Zaid.alhello22@gmail.com</span>
-              <span>Location: UAE (Dubai)</span>
-              <span>LinkedIn: <a href="https://www.linkedin.com/in/zaid-alhelo-b7202921b/" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">linkedin.com/in/zaid-alhelo-b7202921b</a></span>
-              <span>GitHub: <a href="https://github.com/zaidalhello" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">github.com/zaidalhello</a></span>
+            <div class="cv-title">Flutter &amp; .NET Software Developer</div>
+            <p class="cv-contact">
+              <span>Dubai, UAE</span><span class="cv-sep">&middot;</span>
+              <span><a href="tel:+971505407578">+971 50 540 7578</a></span><span class="cv-sep">&middot;</span>
+              <span><a href="mailto:Zaid.alhello22@gmail.com">Zaid.alhello22@gmail.com</a></span><span class="cv-sep">&middot;</span>
+              <span><a href="https://www.linkedin.com/in/zaid-alhelo-b7202921b/" target="_blank" rel="noopener noreferrer">linkedin.com/in/zaid-alhelo-b7202921b</a></span><span class="cv-sep">&middot;</span>
+              <span><a href="https://github.com/zaidalhello" target="_blank" rel="noopener noreferrer">github.com/zaidalhello</a></span><span class="cv-sep">&middot;</span>
+              <span><a href="https://zaidalhello.github.io/zaid-protofoilo/" target="_blank" rel="noopener noreferrer">zaidalhello.github.io/zaid-protofoilo</a></span>
+            </p>
+          </header>
+
+          <!-- Professional Summary -->
+          <div class="cv-section">
+            <h2 class="cv-h">Professional Summary</h2>
+            <p class="cv-summary">Software Engineer with 3+ years of experience building cross-platform mobile apps with Flutter and Dart for Android and iOS, and backend services with C#, ASP.NET Core, Entity Framework Core, and SQL Server. Delivers complete applications, from mobile interface to RESTful APIs, database design, and third-party integrations. Strong in Clean Architecture, BLoC, Provider, MVVM, and MVC. Published production apps on the Google Play Store and prepared app architectures for iOS App Store release and compliance. B.A. in Software Engineering, Mutah University (2019 – 2023).</p>
+          </div>
+
+          <!-- Technical Skills -->
+          <div class="cv-section">
+            <h2 class="cv-h">Technical Skills</h2>
+            <div class="cv-skills">
+              <div class="cv-skill-row"><span class="cv-skill-label">Mobile</span><span class="cv-skill-val">Flutter, Dart, Android, iOS, Google Play Store, App Store</span></div>
+              <div class="cv-skill-row"><span class="cv-skill-label">Backend</span><span class="cv-skill-val">C#, .NET, ASP.NET Core, Entity Framework Core, RESTful APIs, WebSockets, API Integration</span></div>
+              <div class="cv-skill-row"><span class="cv-skill-label">Architecture</span><span class="cv-skill-val">Clean Architecture, BLoC, Cubit, Provider, MVVM, MVC</span></div>
+              <div class="cv-skill-row"><span class="cv-skill-label">Databases</span><span class="cv-skill-val">SQL Server, PostgreSQL, Supabase, MongoDB, SQL</span></div>
+              <div class="cv-skill-row"><span class="cv-skill-label">Web</span><span class="cv-skill-val">JavaScript (ES6+), React.js, Node.js, Express.js</span></div>
+              <div class="cv-skill-row"><span class="cv-skill-label">Firebase</span><span class="cv-skill-val">Authentication, Cloud Messaging (FCM), Cloud Storage</span></div>
+              <div class="cv-skill-row"><span class="cv-skill-label">Tools</span><span class="cv-skill-val">Git, GitHub, Android Studio, VS Code, Figma, Figma to Code</span></div>
+              <div class="cv-skill-row"><span class="cv-skill-label">Practices</span><span class="cv-skill-val">Test-Driven Development (TDD), Unit Testing, UI &amp; Render Optimization, Debugging, Performance Optimization</span></div>
             </div>
           </div>
 
-          <!-- CV Summary -->
+          <!-- Work Experience -->
           <div class="cv-section">
-            <div class="cv-section-title">Professional Summary</div>
-            <p style="font-size: 0.88rem; line-height: 1.55;">
-              Software Engineer with 3+ years of experience building Android and iOS mobile apps with Flutter and Dart, and backend services with C#, ASP.NET Core, Entity Framework Core, and SQL Server. Builds secure RESTful APIs and integrates third-party services. Works with Clean Architecture, BLoC, Provider, MVVM, and MVC. B.A. in Software Engineering, Mutah University (2019 – 2023).
-            </p>
-          </div>
+            <h2 class="cv-h">Work Experience</h2>
 
-          <!-- CV Skills -->
-          <div class="cv-section">
-            <div class="cv-section-title">Skills</div>
-            <div class="cv-skill-group" style="font-size: 0.88rem; line-height: 1.6;"><strong>Mobile:</strong> Flutter, Dart, Android, iOS, Google Play, App Store</div>
-            <div class="cv-skill-group" style="font-size: 0.88rem; line-height: 1.6;"><strong>Backend:</strong> C#, .NET, ASP.NET Core, Entity Framework Core, RESTful APIs, WebSockets</div>
-            <div class="cv-skill-group" style="font-size: 0.88rem; line-height: 1.6;"><strong>Architecture:</strong> Clean Architecture, BLoC, Cubit, Provider, MVVM, MVC</div>
-            <div class="cv-skill-group" style="font-size: 0.88rem; line-height: 1.6;"><strong>Databases:</strong> SQL Server, PostgreSQL, Supabase, MongoDB</div>
-            <div class="cv-skill-group" style="font-size: 0.88rem; line-height: 1.6;"><strong>Firebase:</strong> Authentication, Cloud Messaging, Cloud Storage</div>
-            <div class="cv-skill-group" style="font-size: 0.88rem; line-height: 1.6;"><strong>Web:</strong> JavaScript (ES6+), React.js, Node.js, Express.js</div>
-            <div class="cv-skill-group" style="font-size: 0.88rem; line-height: 1.6;"><strong>Tools:</strong> Git, GitHub, Android Studio, VS Code, Figma</div>
-            <div class="cv-skill-group" style="font-size: 0.88rem; line-height: 1.6;"><strong>Practices:</strong> Test-Driven Development (TDD), Unit Testing, UI &amp; Render Optimization, API Integration</div>
-          </div>
-
-          <!-- CV Experience -->
-          <div class="cv-section">
-            <div class="cv-section-title">Work Experience</div>
-
-            <div class="cv-job" style="margin-bottom: 14px;">
-              <div style="font-weight: 700; color: #FFFFFF;">Noor Al Mamzar — Flutter &amp; .NET Developer</div>
-              <div style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 4px;">August 2026 – Present</div>
-              <ul style="padding-left: 20px; font-size: 0.88rem; line-height: 1.5;">
+            <article class="cv-job">
+              <div class="cv-job-head">
+                <h3 class="cv-job-title">Flutter &amp; .NET Developer <span class="cv-job-company">&middot; Noor Al Mamzar</span></h3>
+                <span class="cv-job-date">August 2026 – Present</span>
+              </div>
+              <ul class="cv-list">
                 <li>Build and maintain cross-platform mobile apps for Android and iOS with Flutter and Dart.</li>
                 <li>Build backend features and RESTful APIs with C# and ASP.NET Core.</li>
                 <li>Develop Noor Al Mamzar HR, a patient app for appointment booking, online payments, and patient services.</li>
-                <li>Develop Noor Al Mamzar Doctors, an app with Firebase Cloud Messaging push notifications.</li>
+                <li>Develop Noor Al Mamzar Doctors, an app with Firebase Cloud Messaging push notifications and backend services.</li>
                 <li>Maintain and support the American Aesthetic Medical Center HR mobile app.</li>
-                <li>Handle the full development cycle: new features, API integration, debugging, testing, and performance.</li>
-                <li>Work with the team to analyze requirements, fix technical issues, and improve the apps.</li>
+                <li>Handle the full development cycle: features, API integration, debugging, testing, and performance.</li>
+                <li>Work with the team to analyze requirements, resolve technical issues, and improve the apps.</li>
               </ul>
-            </div>
+            </article>
 
-            <div class="cv-job" style="margin-bottom: 14px;">
-              <div style="font-weight: 700; color: #FFFFFF;">Almudeer — Flutter &amp; .NET Developer</div>
-              <div style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 4px;">May 2025 – July 2026</div>
-              <ul style="padding-left: 20px; font-size: 0.88rem; line-height: 1.5;">
+            <article class="cv-job">
+              <div class="cv-job-head">
+                <h3 class="cv-job-title">Flutter &amp; .NET Developer <span class="cv-job-company">&middot; Almudeer</span></h3>
+                <span class="cv-job-date">May 2025 – July 2026</span>
+              </div>
+              <ul class="cv-list">
                 <li>Developed and maintained the Almudeer HR mobile app with Flutter and Dart.</li>
                 <li>Built backend features and RESTful APIs with .NET.</li>
                 <li>Integrated Supabase and PostgreSQL to support app features.</li>
-                <li>Built employee workflows for annual leave, sick leave, loan requests, complaints, and reports.</li>
-                <li>Used Provider for state management and MVC architecture.</li>
-                <li>Handled database operations, API integration, debugging, testing, and maintenance.</li>
+                <li>Built employee workflows: annual leave, sick leave, loan requests, complaints, and reports.</li>
+                <li>Used Provider for state management and followed MVC architecture.</li>
+                <li>Handled testing, debugging, database operations, and maintenance to keep the app reliable.</li>
               </ul>
-            </div>
+            </article>
 
-            <div class="cv-job" style="margin-bottom: 14px;">
-              <div style="font-weight: 700; color: #FFFFFF;">FYI — Software Developer Intern</div>
-              <div style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 4px;">August 2024 – April 2025</div>
-              <ul style="padding-left: 20px; font-size: 0.88rem; line-height: 1.5;">
+            <article class="cv-job">
+              <div class="cv-job-head">
+                <h3 class="cv-job-title">Software Developer Intern <span class="cv-job-company">&middot; FYI</span></h3>
+                <span class="cv-job-date">August 2024 – April 2025</span>
+              </div>
+              <ul class="cv-list">
                 <li>Maintained and improved the FYI AI Workspace application.</li>
                 <li>Found and fixed software bugs and technical issues.</li>
-                <li>Tested fixes and checked app behavior after each change.</li>
+                <li>Improved app functionality and stability, and tested fixes after each change.</li>
                 <li>Worked with the development team on ongoing maintenance and improvements.</li>
               </ul>
-            </div>
+            </article>
 
-            <div class="cv-job" style="margin-bottom: 14px;">
-              <div style="font-weight: 700; color: #FFFFFF;">Volt HRMS Company — Flutter &amp; .NET Developer</div>
-              <div style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 4px;">May 2023 – July 2024</div>
-              <ul style="padding-left: 20px; font-size: 0.88rem; line-height: 1.5;">
+            <article class="cv-job">
+              <div class="cv-job-head">
+                <h3 class="cv-job-title">Flutter &amp; .NET Developer <span class="cv-job-company">&middot; Volt HRMS Company</span></h3>
+                <span class="cv-job-date">May 2023 – July 2024</span>
+              </div>
+              <ul class="cv-list">
                 <li>Developed and maintained Volt HRMS and Volt Clock mobile apps with Flutter and Dart.</li>
-                <li>Built backend features with C# and .NET.</li>
-                <li>Built and integrated RESTful APIs between the mobile apps and backend services.</li>
+                <li>Built backend features with C# and .NET, and integrated RESTful APIs with the mobile apps.</li>
                 <li>Built HR features for employee attendance, time tracking, and workforce management.</li>
-                <li>Used BLoC for state management and MVVM architecture.</li>
-                <li>Handled debugging, performance optimization, app testing, maintenance, and production releases.</li>
+                <li>Used BLoC for state management and MVVM principles for clean, scalable architecture.</li>
+                <li>Handled debugging, performance optimization, testing, maintenance, and production releases.</li>
               </ul>
-            </div>
+            </article>
 
-            <div class="cv-job" style="margin-bottom: 14px;">
-              <div style="font-weight: 700; color: #FFFFFF;">ProgressSoft — Java Developer Intern</div>
-              <div style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 4px;">July 2022 – September 2022</div>
-              <ul style="padding-left: 20px; font-size: 0.88rem; line-height: 1.5;">
+            <article class="cv-job">
+              <div class="cv-job-head">
+                <h3 class="cv-job-title">Java Developer Intern <span class="cv-job-company">&middot; ProgressSoft</span></h3>
+                <span class="cv-job-date">July 2022 – September 2022</span>
+              </div>
+              <ul class="cv-list">
                 <li>Built web pages and database components with Java, JSP, and MVC architecture.</li>
                 <li>Wrote backend routines and application features.</li>
                 <li>Used Test-Driven Development (TDD) to improve code quality.</li>
                 <li>Debugged code and worked with the development team.</li>
               </ul>
+            </article>
+          </div>
+
+          <!-- Key Projects -->
+          <div class="cv-section">
+            <h2 class="cv-h">Key Projects</h2>
+
+            <div class="cv-project">
+              <h3 class="cv-project-title">VOLT HRMS <span>&mdash; HR Management Mobile Application</span></h3>
+              <p class="cv-project-desc">Cross-platform HRMS app with employee management, attendance, leave management, and request workflows.</p>
+              <p class="cv-project-stack"><strong>Stack:</strong> Flutter, Dart, C#, ASP.NET Core, RESTful APIs, Entity Framework Core, SQL Server, Git</p>
+            </div>
+
+            <div class="cv-project">
+              <h3 class="cv-project-title">VOLT CLOCK <span>&mdash; Attendance &amp; Time-Tracking Application</span></h3>
+              <p class="cv-project-desc">Mobile attendance and time-tracking app with APIs for employee clock-in and clock-out, maintenance, debugging, and performance improvements.</p>
+              <p class="cv-project-stack"><strong>Stack:</strong> Flutter, Dart, C#, ASP.NET Core, RESTful APIs, Entity Framework Core, SQL Server, Git</p>
+            </div>
+
+            <div class="cv-project">
+              <h3 class="cv-project-title">ALMUDEER HR <span>&mdash; Employee Self-Service Application</span></h3>
+              <p class="cv-project-desc">Employee self-service HR app for annual, monthly, and sick leave requests, loans, complaints, reports, and approval workflows.</p>
+              <p class="cv-project-stack"><strong>Stack:</strong> Flutter, Dart, Supabase, PostgreSQL, Provider, REST APIs, MVC, Git</p>
+            </div>
+
+            <div class="cv-project">
+              <h3 class="cv-project-title">NOOR AL MAMZAR HR <span>&mdash; Patient Mobile Application</span></h3>
+              <p class="cv-project-desc">Patient app for Noor Al Mamzar Medical Center with appointment booking, online payments, patient services, and .NET backend integration.</p>
+              <p class="cv-project-stack"><strong>Stack:</strong> Flutter, Dart, BLoC, Cubit, .NET, REST APIs, API Integration, Git</p>
+            </div>
+
+            <div class="cv-project">
+              <h3 class="cv-project-title">NOOR AL MAMZAR DOCTORS <span>&mdash; Doctors Mobile Application</span></h3>
+              <p class="cv-project-desc">Doctors app for Noor Al Mamzar Medical Center with Firebase push notifications, notification handling, doctor workflows, and .NET backend integration.</p>
+              <p class="cv-project-stack"><strong>Stack:</strong> Flutter, Dart, BLoC, Firebase Cloud Messaging (FCM), .NET, REST APIs, JSON, Git</p>
+            </div>
+
+            <div class="cv-project">
+              <h3 class="cv-project-title">AMERICAN AESTHETIC MEDICAL CENTER HR <span>&mdash; HR Mobile Application</span></h3>
+              <p class="cv-project-desc">HR mobile app built and maintained with Flutter, with backend integration, troubleshooting, and feature support.</p>
+              <p class="cv-project-stack"><strong>Stack:</strong> Flutter, Dart, REST APIs, API Integration, Git</p>
             </div>
           </div>
 
-          <!-- CV Projects -->
+          <!-- Education -->
           <div class="cv-section">
-            <div class="cv-section-title">Projects</div>
-            <ul style="padding-left: 20px; font-size: 0.88rem; line-height: 1.6;">
-              <li><strong>VOLT HRMS</strong> — HR mobile app with Flutter, Dart, C#, ASP.NET Core, REST APIs, Entity Framework Core, and SQL Server. Covers attendance, leave management, and requests.</li>
-              <li><strong>VOLT CLOCK</strong> — Attendance and time-tracking app with Flutter, Dart, and C# ASP.NET Core APIs for clock-in and clock-out. Uses SQL Server.</li>
-              <li><strong>ALMUDEER HR</strong> — Employee self-service HR app with Flutter, Dart, Supabase, PostgreSQL, Provider, REST APIs, and MVC. Covers leave requests, loans, complaints, and reports.</li>
-              <li><strong>NOOR AL MAMZAR HR</strong> — Patient app with Flutter, Dart, BLoC, Cubit, and .NET backend APIs. Covers appointment booking, online payments, and patient services.</li>
-              <li><strong>NOOR AL MAMZAR DOCTORS</strong> — Doctors app with Flutter, Dart, BLoC, Firebase Cloud Messaging push notifications, and .NET backend APIs.</li>
-              <li><strong>AMERICAN AESTHETIC MEDICAL CENTER HR</strong> — HR app with Flutter, Dart, and REST APIs. Includes maintenance and troubleshooting.</li>
-            </ul>
+            <h2 class="cv-h">Education</h2>
+            <div class="cv-entry">
+              <div><strong>B.A. in Software Engineering</strong> <span class="cv-muted">&mdash; Mutah University</span></div>
+              <span class="cv-date">2019 – 2023</span>
+            </div>
           </div>
 
-          <!-- CV Education -->
+          <!-- Certifications -->
           <div class="cv-section">
-            <div class="cv-section-title">Education</div>
-            <div class="cv-entry" style="font-size: 0.88rem; line-height: 1.6;"><strong>B.A. in Software Engineering</strong> — Mutah University, Jordan | 2019 – 2023</div>
+            <h2 class="cv-h">Certifications</h2>
+            <div class="cv-entry">
+              <div><strong>Flutter Advanced Course</strong> <span class="cv-muted">&mdash; BLoC &amp; MVVM Pattern</span></div>
+            </div>
+            <div class="cv-entry">
+              <div><strong>Database Integration and Management</strong> <span class="cv-muted">&mdash; Coursera</span></div>
+              <a href="https://www.coursera.org/account/accomplishments/verify/JS0RZ3QV24CE" target="_blank" rel="noopener noreferrer">Verify</a>
+            </div>
+            <div class="cv-entry">
+              <div><strong>Introduction to Programming With C#</strong> <span class="cv-muted">&mdash; Coursera</span></div>
+              <a href="https://www.coursera.org/account/accomplishments/verify/MFNCU3BPT4NO" target="_blank" rel="noopener noreferrer">Verify</a>
+            </div>
           </div>
 
-          <!-- CV Certifications -->
+          <!-- Languages -->
           <div class="cv-section">
-            <div class="cv-section-title">Certifications</div>
-            <div class="cv-entry" style="font-size: 0.88rem; line-height: 1.6;"><strong>Flutter Advanced Course</strong> — BLoC and MVVM Pattern</div>
-            <div class="cv-entry" style="font-size: 0.88rem; line-height: 1.6;"><strong>Database Integration and Management</strong> — Coursera</div>
-            <div class="cv-entry" style="font-size: 0.88rem; line-height: 1.6;"><strong>Introduction to Programming With C#</strong> — Coursera</div>
-          </div>
-
-          <!-- CV Languages -->
-          <div class="cv-section" style="margin-bottom: 0;">
-            <div class="cv-section-title">Languages</div>
-            <div class="cv-entry" style="font-size: 0.88rem; line-height: 1.6;">English — Professional Working Proficiency</div>
-            <div class="cv-entry" style="font-size: 0.88rem; line-height: 1.6;">Arabic — Native Speaker</div>
+            <h2 class="cv-h">Languages</h2>
+            <p class="cv-langs"><strong>English</strong> &mdash; Professional Working Proficiency <span class="cv-sep">&middot;</span> <strong>Arabic</strong> &mdash; Native Speaker</p>
           </div>
         </div>
       </div>
 
-      <div class="modal-footer">
-        <button class="btn btn-secondary btn-sm" data-copy="Zaid.alhello22@gmail.com">
-          <i class="fas fa-copy"></i> Copy Email
-        </button>
-        <button id="print-cv-btn" class="btn btn-primary btn-sm">
-          <i class="fas fa-print"></i> Print / Save as PDF
-        </button>
+      <div class="cv-toolbar">
+        <span class="cv-toolbar-info">A4 format &middot; ATS-friendly &middot; Up to date</span>
+        <div class="cv-toolbar-actions">
+          <button class="btn btn-secondary btn-sm" data-copy="Zaid.alhello22@gmail.com">
+            <i class="fas fa-copy"></i> Copy Email
+          </button>
+          <a class="btn btn-secondary btn-sm" href="assest/Zaid_Alhelo_CV_ATS.pdf" download="Zaid_Alhelo_CV_ATS.pdf">
+            <i class="fas fa-file-lines"></i> ATS PDF
+          </a>
+          <button id="print-cv-btn" class="btn btn-secondary btn-sm">
+            <i class="fas fa-print"></i> Print
+          </button>
+          <a class="btn btn-primary btn-sm" href="assest/Zaid_Alhelo_CV.pdf" download="Zaid_Alhelo_CV.pdf">
+            <i class="fas fa-file-arrow-down"></i> Download CV (PDF)
+          </a>
+        </div>
       </div>
-
     </div>
   </div>
 
