@@ -460,7 +460,7 @@
 /* ------------------------------ PRINT / A4 ------------------------------- */
 @page {
   size: A4;
-  margin: 13mm 14mm;
+  margin: 0;
 }
 
 @media print {
@@ -469,7 +469,9 @@
     height: auto !important;
     overflow: visible !important;
     background: #FFFFFF !important;
+    background-color: #FFFFFF !important;
     color: #111827 !important;
+    color-scheme: light !important;
   }
 
   *,
@@ -536,7 +538,9 @@
     max-width: none !important;
     min-height: 0 !important;
     margin: 0 !important;
-    padding: 0 !important;
+    padding: 13mm 14mm !important;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
     background: #FFFFFF !important;
     color: #1F2937 !important;
     border: none !important;
