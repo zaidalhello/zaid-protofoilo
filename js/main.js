@@ -102,7 +102,6 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   backToTopBtn?.addEventListener('click', () => {
-    window.soundFX?.playClick();
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 
@@ -115,7 +114,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (mobileToggle && mobileDrawer) {
     mobileToggle.addEventListener('click', () => {
-      window.soundFX?.playClick();
       const isActive = mobileDrawer.classList.toggle('active');
       mobileToggle.innerHTML = isActive 
         ? '<i class="fas fa-times"></i>' 
@@ -127,20 +125,6 @@ document.addEventListener('DOMContentLoaded', () => {
         mobileDrawer.classList.remove('active');
         mobileToggle.innerHTML = '<i class="fas fa-bars"></i>';
       });
-    });
-  }
-
-  // --------------------------------------------------------------------------
-  // 5. AUDIO FEEDBACK TOGGLE
-  // --------------------------------------------------------------------------
-  const audioToggle = document.getElementById('audio-toggle');
-  if (audioToggle) {
-    audioToggle.addEventListener('click', () => {
-      const isEnabled = window.soundFX?.toggle();
-      audioToggle.innerHTML = isEnabled
-        ? '<i class="fas fa-volume-high text-cyan"></i>'
-        : '<i class="fas fa-volume-xmark"></i>';
-      showToast(isEnabled ? 'Sound effects enabled 🔊' : 'Sound effects muted 🔇');
     });
   }
 
@@ -327,7 +311,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   phoneTabs.forEach((tab) => {
     tab.addEventListener('click', () => {
-      window.soundFX?.playClick();
       phoneTabs.forEach((t) => t.classList.remove('active'));
       tab.classList.add('active');
 
@@ -361,7 +344,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Global handler for interactive clicks inside the phone mockup
   window.phoneAction = function (title, message) {
-    window.soundFX?.playChime();
     showToast(`📱 ${title}: ${message}`);
   };
 
@@ -450,7 +432,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   codeTabs.forEach((tab) => {
     tab.addEventListener('click', () => {
-      window.soundFX?.playBeep();
       codeTabs.forEach((t) => t.classList.remove('active'));
       tab.classList.add('active');
 
@@ -472,14 +453,12 @@ document.addEventListener('DOMContentLoaded', () => {
   openCvBtns.forEach((btn) => {
     btn.addEventListener('click', (e) => {
       e.preventDefault();
-      window.soundFX?.playChime();
       cvModal?.classList.add('active');
       document.body.style.overflow = 'hidden';
     });
   });
 
   closeCvBtn?.addEventListener('click', () => {
-    window.soundFX?.playClick();
     cvModal?.classList.remove('active');
     document.body.style.overflow = '';
   });
@@ -492,7 +471,6 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   printCvBtn?.addEventListener('click', () => {
-    window.soundFX?.playClick();
     window.print();
   });
 
@@ -555,14 +533,12 @@ document.addEventListener('DOMContentLoaded', () => {
         projectModalScreensSection.style.display = screens.length ? '' : 'none';
       }
 
-      window.soundFX?.playChime();
       projectModal.classList.add('active');
       document.body.style.overflow = 'hidden';
     });
   });
 
   closeProjectBtn?.addEventListener('click', () => {
-    window.soundFX?.playClick();
     closeProjectModal();
   });
 
@@ -587,7 +563,6 @@ document.addEventListener('DOMContentLoaded', () => {
       const textToCopy = btn.getAttribute('data-copy');
       if (textToCopy) {
         navigator.clipboard.writeText(textToCopy).then(() => {
-          window.soundFX?.playChime();
           showToast(`📋 Copied: ${textToCopy}`);
         }).catch(() => {
           showToast('Failed to copy to clipboard');
